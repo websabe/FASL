@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفيديوهات التعليمية - إسعافك ينقذ حياتي</title>
+    <meta name="description" content="شاهد فيديوهات تعليمية قصيرة توضح خطوات الإسعافات الأولية بشكل عملي وواضح">
+
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ملفات CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+
+    <!-- أيقونة الموقع -->
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+</head>
+
+<body>
+    <!-- رأس الصفحة -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <span>إسعافك ينقذ حياتي</span>
+            </a>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="../about.html" class="nav-link">من نحن</a></li>
+                <li><a href="../objectives.html" class="nav-link">الأهداف</a></li>
+                <li><a href="../articles/" class="nav-link">المقالات</a></li>
+                <li><a href="index.html" class="nav-link active">الفيديوهات</a></li>
+                <li><a href="../infographics/" class="nav-link">الإنفوجرافيك</a></li>
+                <li><a href="../activities/" class="nav-link">الأنشطة</a></li>
+                <li><a href="../quiz/" class="nav-link">الاختبار</a></li>
+                <li><a href="../contact.html" class="nav-link">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- قسم الصفحة الرئيسية -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title animate-fadeInDown">الفيديوهات التعليمية</h1>
+                <p class="page-subtitle animate-fadeInUp animate-delay-200">
+                    شاهد وتعلم الإسعافات الأولية بشكل عملي وممتع
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الفيديو المميز -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">فيديو مميز</h2>
+            <div class="featured-video scroll-reveal animate-delay-200">
+                <div class="video-player">
+                    <div class="video-thumbnail">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'><rect width='800' height='450' fill='%23667eea'/><circle cx='400' cy='225' r='80' fill='rgba(255,255,255,0.2)'/><polygon points='370,190 370,260 430,225' fill='white'/></svg>"
+                            alt="فيديو مميز">
+                        <button class="play-button">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    <div class="video-info">
+                        <h3>دليل المبتدئين للإسعافات الأولية</h3>
+                        <p>فيديو شامل يشرح أساسيات الإسعافات الأولية للأطفال بطريقة مبسطة وممتعة</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-clock"></i> 8:45</span>
+                            <span><i class="fas fa-eye"></i> 2,456 مشاهدة</span>
+                            <span><i class="fas fa-thumbs-up"></i> 234</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم تصفية الفيديوهات -->
+    <section class="section" style="background: var(--gray-100);">
+        <div class="container">
+            <div class="videos-filter scroll-reveal">
+                <div class="filter-group">
+                    <label for="category-filter">التصنيف:</label>
+                    <select id="category-filter">
+                        <option value="all">جميع الفيديوهات</option>
+                        <option value="basic">أساسيات</option>
+                        <option value="wounds">جروح وكدمات</option>
+                        <option value="burns">حروق</option>
+                        <option value="bleeding">نزيف</option>
+                        <option value="emergency">طوارئ</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="duration-filter">المدة:</label>
+                    <select id="duration-filter">
+                        <option value="all">أي مدة</option>
+                        <option value="short">قصير (< 5 دقائق)</option>
+                        <option value="medium">متوسط (5-10 دقائق)</option>
+                        <option value="long">طويل (> 10 دقائق)</option>
+                    </select>
+                </div>
+
+                <div class="search-group">
+                    <input type="text" id="search-input" placeholder="ابحث عن فيديو...">
+                    <button type="button" class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم قائمة الفيديوهات -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">جميع الفيديوهات</h2>
+            <div class="videos-grid" id="videosGrid">
+                <!-- فيديو 1 -->
+                <div class="video-card scroll-reveal animate-delay-100" data-category="basic" data-duration="medium">
+                    <div class="video-thumbnail">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'><rect width='400' height='225' fill='%23667eea'/><circle cx='200' cy='112' r='40' fill='rgba(255,255,255,0.2)'/><polygon points='185,90 185,135 215,112' fill='white'/></svg>"
+                            alt="فيديو أساسيات الإسعافات الأولية">
+                        <div class="video-duration">5:32</div>
+                        <button class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    <div class="video-info">
+                        <h3>أساسيات الإسعافات الأولية</h3>
+                        <p>تعلم المفاهيم الأساسية والمهمة للإسعافات الأولية</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye"></i> 1,234</span>
+                            <span><i class="fas fa-thumbs-up"></i> 89</span>
+                            <span class="level-badge beginner">مبتدئ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- فيديو 2 -->
+                <div class="video-card scroll-reveal animate-delay-200" data-category="wounds" data-duration="short">
+                    <div class="video-thumbnail">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'><rect width='400' height='225' fill='%23764ba2'/><circle cx='200' cy='112' r='40' fill='rgba(255,255,255,0.2)'/><polygon points='185,90 185,135 215,112' fill='white'/></svg>"
+                            alt="فيديو تضميد الجروح">
+                        <div class="video-duration">3:45</div>
+                        <button class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    <div class="video-info">
+                        <h3>كيفية تضميد الجروح البسيطة</h3>
+                        <p>شرح عملي لخطوات تضميد الجروح بشكل صحيح</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye"></i> 987</span>
+                            <span><i class="fas fa-thumbs-up"></i> 67</span>
+                            <span class="level-badge beginner">مبتدئ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- فيديو 3 -->
+                <div class="video-card scroll-reveal animate-delay-300" data-category="burns" data-duration="short">
+                    <div class="video-thumbnail">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'><rect width='400' height='225' fill='%23f093fb'/><circle cx='200' cy='112' r='40' fill='rgba(255,255,255,0.2)'/><polygon points='185,90 185,135 215,112' fill='white'/></svg>"
+                            alt="فيديو الحروق الخفيفة">
+                        <div class="video-duration">4:12</div>
+                        <button class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    <div class="video-info">
+                        <h3>الإسعافات الأولية للحروق الخفيفة</h3>
+                        <p>ما يجب فعله وما لا يجب فعله عند الحروق البسيطة</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye"></i> 756</span>
+                            <span><i class="fas fa-thumbs-up"></i> 45</span>
+                            <span class="level-badge intermediate">متوسط</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- فيديو 4 -->
+                <div class="video-card scroll-reveal animate-delay-400" data-category="bleeding" data-duration="short">
+                    <div class="video-thumbnail">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'><rect width='400' height='225' fill='%23f5576c'/><circle cx='200' cy='112' r='40' fill='rgba(255,255,255,0.2)'/><polygon points='185,90 185,135 215,112' fill='white'/></svg>"
+                            alt="فيديو نزيف الأنف">
+                        <div class="video-duration">2:58</div>
+                        <button class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    <div class="video-info">
+                        <h3>إيقاف نزيف الأنف</h3>
+                        <p>خطوات سريعة وفعالة لإيقاف نزيف الأنف</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye"></i> 543</span>
+                            <span><i class="fas fa-thumbs-up"></i> 32</span>
+                            <span class="level-badge beginner">مبتدئ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- فيديو 5 -->
+                <div class="video-card scroll-reveal animate-delay-500" data-category="emergency"
+                    data-duration="medium">
+                    <div class="video-thumbnail">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'><rect width='400' height='225' fill='%234ecdc4'/><circle cx='200' cy='112' r='40' fill='rgba(255,255,255,0.2)'/><polygon points='185,90 185,135 215,112' fill='white'/></svg>"
+                            alt="فيديو الاتصال بالطوارئ">
+                        <div class="video-duration">6:15</div>
+                        <button class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    <div class="video-info">
+                        <h3>كيفية الاتصال بخدمات الطوارئ</h3>
+                        <p>تعلم الأرقام المهمة وكيفية طلب المساعدة</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye"></i> 432</span>
+                            <span><i class="fas fa-thumbs-up"></i> 28</span>
+                            <span class="level-badge intermediate">متوسط</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- فيديو 6 -->
+                <div class="video-card scroll-reveal animate-delay-600" data-category="basic" data-duration="long">
+                    <div class="video-thumbnail">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'><rect width='400' height='225' fill='%2345b7d1'/><circle cx='200' cy='112' r='40' fill='rgba(255,255,255,0.2)'/><polygon points='185,90 185,135 215,112' fill='white'/></svg>"
+                            alt="فيديو صندوق الإسعافات">
+                        <div class="video-duration">12:30</div>
+                        <button class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    <div class="video-info">
+                        <h3>صندوق الإسعافات الأولية الكامل</h3>
+                        <p>دليل شامل لمحتويات صندوق الإسعافات واستخداماتها</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye"></i> 321</span>
+                            <span><i class="fas fa-thumbs-up"></i> 19</span>
+                            <span class="level-badge advanced">متقدم</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- فيديو 7 -->
+                <div class="video-card scroll-reveal animate-delay-700" data-category="wounds" data-duration="medium">
+                    <div class="video-thumbnail">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'><rect width='400' height='225' fill='%23f9ca24'/><circle cx='200' cy='112' r='40' fill='rgba(255,255,255,0.2)'/><polygon points='185,90 185,135 215,112' fill='white'/></svg>"
+                            alt="فيديو الكدمات والرضوض">
+                        <div class="video-duration">7:22</div>
+                        <button class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    <div class="video-info">
+                        <h3>التعامل مع الكدمات والرضوض</h3>
+                        <p>كيفية تخفيف الألم والتورم بطرق بسيطة</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye"></i> 289</span>
+                            <span><i class="fas fa-thumbs-up"></i> 15</span>
+                            <span class="level-badge intermediate">متوسط</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- فيديو 8 -->
+                <div class="video-card scroll-reveal animate-delay-800" data-category="emergency" data-duration="long">
+                    <div class="video-thumbnail">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'><rect width='400' height='225' fill='%236c5ce7'/><circle cx='200' cy='112' r='40' fill='rgba(255,255,255,0.2)'/><polygon points='185,90 185,135 215,112' fill='white'/></svg>"
+                            alt="فيديو المواقف الطارئة">
+                        <div class="video-duration">15:45</div>
+                        <button class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    <div class="video-info">
+                        <h3>المواقف الطارئة - دليل شامل</h3>
+                        <p>كيفية اتخاذ القرار الصحيح في المواقف الحرجة</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye"></i> 198</span>
+                            <span><i class="fas fa-thumbs-up"></i> 12</span>
+                            <span class="level-badge advanced">متقدم</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- زر تحميل المزيد -->
+            <div class="load-more-container">
+                <button class="load-more-btn" id="loadMoreBtn">
+                    <i class="fas fa-plus"></i>
+                    تحميل المزيد من الفيديوهات
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-heartbeat"></i> إسعافك ينقذ حياتي</h3>
+                    <p>
+                        موقع تعليمي متخصص في تعليم الإسعافات الأولية للطلاب بطريقة مبسطة وممتعة،
+                        بهدف نشر الوعي الصحي وحماية الأطفال من الحوادث اليومية.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li><a href="../about.html">من نحن</a></li>
+                        <li><a href="../objectives.html">الأهداف</a></li>
+                        <li><a href="../contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>المحتوى التعليمي</h3>
+                    <ul>
+                        <li><a href="../articles/">المقالات</a></li>
+                        <li><a href="index.html">الفيديوهات</a></li>
+                        <li><a href="../infographics/">الإنفوجرافيك</a></li>
+                        <li><a href="../activities/">الأنشطة</a></li>
+                        <li><a href="../quiz/">الاختبار</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <p><i class="fas fa-envelope"></i> info@firstaid-edu.com</p>
+                    <p><i class="fas fa-phone"></i> 0123456789</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 إسعافك ينقذ حياتي. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ملفات JavaScript -->
+    <script src="../assets/js/utils.js"></script>
+    <script src="../assets/js/main.js"></script>
+
+    <script>
+        // أنماط إضافية لصفحة الفيديوهات
+        const videosStyles = document.createElement('style');
+        videosStyles.textContent = `
+            .page-hero {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                padding: 8rem 0 4rem;
+                color: white;
+                text-align: center;
+            }
+            
+            .page-title {
+                font-size: 3rem;
+                font-weight: 700;
+                margin-bottom: 1rem;
+            }
+            
+            .page-subtitle {
+                font-size: 1.25rem;
+                opacity: 0.9;
+            }
+            
+            .featured-video {
+                background: white;
+                border-radius: 12px;
+                overflow: hidden;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                margin-bottom: 3rem;
+            }
+            
+            .video-player {
+                position: relative;
+            }
+            
+            .video-thumbnail {
+                position: relative;
+                height: 400px;
+                overflow: hidden;
+            }
+            
+            .video-thumbnail img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+            
+            .play-button {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                width: 80px;
+                height: 80px;
+                background: rgba(255, 255, 255, 0.9);
+                border: none;
+                border-radius: 50%;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 2rem;
+                color: var(--primary-color);
+                transition: all 0.3s ease;
+            }
+            
+            .play-button:hover {
+                background: white;
+                transform: translate(-50%, -50%) scale(1.1);
+            }
+            
+            .video-info {
+                padding: 2rem;
+            }
+            
+            .video-info h3 {
+                font-size: 1.5rem;
+                color: var(--dark-color);
+                margin-bottom: 0.5rem;
+            }
+            
+            .video-info p {
+                color: var(--gray-600);
+                margin-bottom: 1rem;
+                line-height: 1.6;
+            }
+            
+            .video-meta {
+                display: flex;
+                gap: 2rem;
+                color: var(--gray-500);
+                font-size: 0.9rem;
+            }
+            
+            .video-meta span {
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+            }
+            
+            .videos-filter {
+                background: white;
+                padding: 2rem;
+                border-radius: 12px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                display: flex;
+                gap: 2rem;
+                align-items: center;
+                flex-wrap: wrap;
+                margin-bottom: 3rem;
+            }
+            
+            .filter-group {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+            }
+            
+            .filter-group label {
+                font-weight: 600;
+                color: var(--dark-color);
+            }
+            
+            .filter-group select {
+                padding: 0.5rem 1rem;
+                border: 2px solid var(--gray-200);
+                border-radius: 8px;
+                font-family: var(--font-primary);
+                background: white;
+                cursor: pointer;
+            }
+            
+            .search-group {
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                margin-right: auto;
+            }
+            
+            .search-group input {
+                padding: 0.5rem 1rem;
+                border: 2px solid var(--gray-200);
+                border-radius: 8px;
+                font-family: var(--font-primary);
+                width: 250px;
+            }
+            
+            .search-btn {
+                background: var(--primary-color);
+                color: white;
+                border: none;
+                padding: 0.5rem 1rem;
+                border-radius: 8px;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+            }
+            
+            .search-btn:hover {
+                background: var(--secondary-color);
+            }
+            
+            .videos-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+                gap: 2rem;
+                margin-bottom: 3rem;
+            }
+            
+            .video-card {
+                background: white;
+                border-radius: 12px;
+                overflow: hidden;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                cursor: pointer;
+            }
+            
+            .video-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            }
+            
+            .video-card .video-thumbnail {
+                position: relative;
+                height: 200px;
+            }
+            
+            .video-duration {
+                position: absolute;
+                bottom: 0.5rem;
+                left: 0.5rem;
+                background: rgba(0, 0, 0, 0.8);
+                color: white;
+                padding: 0.25rem 0.5rem;
+                border-radius: 4px;
+                font-size: 0.8rem;
+                font-weight: 500;
+            }
+            
+            .play-overlay {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                width: 60px;
+                height: 60px;
+                background: rgba(255, 255, 255, 0.9);
+                border: none;
+                border-radius: 50%;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1.5rem;
+                color: var(--primary-color);
+                transition: all 0.3s ease;
+                opacity: 0;
+            }
+            
+            .video-card:hover .play-overlay {
+                opacity: 1;
+            }
+            
+            .play-overlay:hover {
+                background: white;
+                transform: translate(-50%, -50%) scale(1.1);
+            }
+            
+            .video-info {
+                padding: 1.5rem;
+            }
+            
+            .video-info h3 {
+                font-size: 1.1rem;
+                color: var(--dark-color);
+                margin-bottom: 0.5rem;
+                line-height: 1.4;
+            }
+            
+            .video-info p {
+                color: var(--gray-600);
+                font-size: 0.9rem;
+                margin-bottom: 1rem;
+                line-height: 1.5;
+            }
+            
+            .video-meta {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 0.5rem;
+            }
+            
+            .video-meta span {
+                display: flex;
+                align-items: center;
+                gap: 0.25rem;
+                color: var(--gray-500);
+                font-size: 0.8rem;
+            }
+            
+            .level-badge {
+                padding: 0.25rem 0.5rem;
+                border-radius: 12px;
+                font-size: 0.7rem;
+                font-weight: 500;
+            }
+            
+            .level-badge.beginner {
+                background: #fef3c7;
+                color: #92400e;
+            }
+            
+            .level-badge.intermediate {
+                background: #dbeafe;
+                color: #1e40af;
+            }
+            
+            .level-badge.advanced {
+                background: #d1fae5;
+                color: #065f46;
+            }
+            
+            .load-more-container {
+                text-align: center;
+                margin-top: 3rem;
+            }
+            
+            .load-more-btn {
+                background: transparent;
+                color: var(--primary-color);
+                border: 2px solid var(--primary-color);
+                padding: 0.75rem 2rem;
+                border-radius: 8px;
+                font-size: 1rem;
+                font-weight: 600;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                margin: 0 auto;
+                transition: all 0.3s ease;
+            }
+            
+            .load-more-btn:hover {
+                background: var(--primary-color);
+                color: white;
+            }
+            
+            @media (max-width: 768px) {
+                .page-title {
+                    font-size: 2.5rem;
+                }
+                
+                .video-thumbnail {
+                    height: 300px;
+                }
+                
+                .videos-filter {
+                    flex-direction: column;
+                    align-items: stretch;
+                    gap: 1rem;
+                }
+                
+                .filter-group {
+                    flex-direction: column;
+                    align-items: stretch;
+                }
+                
+                .filter-group select {
+                    width: 100%;
+                }
+                
+                .search-group {
+                    width: 100%;
+                    margin-right: 0;
+                }
+                
+                .search-group input {
+                    width: 100%;
+                    flex: 1;
+                }
+                
+                .videos-grid {
+                    grid-template-columns: 1fr;
+                    gap: 1.5rem;
+                }
+                
+                .video-info {
+                    padding: 1rem;
+                }
+            }
+        `;
+        document.head.appendChild(videosStyles);
+
+        // وظائف JavaScript للصفحة
+        document.addEventListener('DOMContentLoaded', () => {
+            // تصفية الفيديوهات
+            const categoryFilter = document.getElementById('category-filter');
+            const durationFilter = document.getElementById('duration-filter');
+            const searchInput = document.getElementById('search-input');
+            const videosGrid = document.getElementById('videosGrid');
+            const loadMoreBtn = document.getElementById('loadMoreBtn');
+
+            let allVideos = Array.from(videosGrid.querySelectorAll('.video-card'));
+            let visibleVideos = 6; // عدد الفيديوهات الظاهرة
+
+            // تهيئة العرض
+            function initializeVideos() {
+                allVideos.forEach((video, index) => {
+                    if (index < visibleVideos) {
+                        video.style.display = 'block';
+                    } else {
+                        video.style.display = 'none';
+                    }
+                });
+                updateLoadMoreButton();
+            }
+
+            // تصفية الفيديوهات
+            function filterVideos() {
+                const selectedCategory = categoryFilter.value;
+                const selectedDuration = durationFilter.value;
+                const searchTerm = searchInput.value.toLowerCase();
+
+                let visibleCount = 0;
+
+                allVideos.forEach(video => {
+                    const category = video.dataset.category;
+                    const duration = video.dataset.duration;
+                    const title = video.querySelector('h3').textContent.toLowerCase();
+                    const description = video.querySelector('p').textContent.toLowerCase();
+
+                    const categoryMatch = selectedCategory === 'all' || category === selectedCategory;
+                    const durationMatch = selectedDuration === 'all' || duration === selectedDuration;
+                    const searchMatch = searchTerm === '' || title.includes(searchTerm) || description.includes(searchTerm);
+
+                    if (categoryMatch && durationMatch && searchMatch) {
+                        if (visibleCount < visibleVideos) {
+                            video.style.display = 'block';
+                            visibleCount++;
+                        } else {
+                            video.style.display = 'none';
+                        }
+                    } else {
+                        video.style.display = 'none';
+                    }
+                });
+
+                updateLoadMoreButton();
+            }
+
+            // تحديث زر تحميل المزيد
+            function updateLoadMoreButton() {
+                const visibleVideosCount = Array.from(allVideos)
+                    .filter(video => video.style.display !== 'none').length;
+
+                if (visibleVideosCount < allVideos.length) {
+                    loadMoreBtn.style.display = 'flex';
+                } else {
+                    loadMoreBtn.style.display = 'none';
+                }
+            }
+
+            // تحميل المزيد من الفيديوهات
+            function loadMoreVideos() {
+                visibleVideos += 3;
+                filterVideos();
+            }
+
+            // ربط الأحداث
+            categoryFilter.addEventListener('change', filterVideos);
+            durationFilter.addEventListener('change', filterVideos);
+            searchInput.addEventListener('input', filterVideos);
+            loadMoreBtn.addEventListener('click', loadMoreVideos);
+
+            // معالجة النقر على الفيديو
+            const videoCards = document.querySelectorAll('.video-card');
+            videoCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    const title = card.querySelector('h3').textContent;
+                    Utils.showNotification(`جاري تشغيل: ${title}`, 'info');
+                    // هنا يمكن إضافة منطق تشغيل الفيديو الفعلي
+                });
+            });
+
+            // معالجة الفيديو المميز
+            const featuredVideo = document.querySelector('.featured-video');
+            if (featuredVideo) {
+                const playButton = featuredVideo.querySelector('.play-button');
+                playButton.addEventListener('click', () => {
+                    Utils.showNotification('جاري تشغيل الفيديو المميز...', 'info');
+                });
+            }
+
+            // تهيئة الصفحة
+            initializeVideos();
+        });
+    </script>
+</body>
+
+</html>

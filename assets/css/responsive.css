@@ -1,0 +1,257 @@
+/* التصميم المتجاوب للأجهزة اللوحية */
+@media (max-width: 1024px) {
+    .container {
+        max-width: 960px;
+        padding: 0 2rem;
+    }
+
+    .hero-title {
+        font-size: 3.5rem;
+    }
+
+    .section-title {
+        font-size: 2.25rem;
+    }
+
+    .content-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+    }
+
+    .nav-menu {
+        gap: 1.5rem;
+    }
+}
+
+/* التصميم المتجاوب للهواتف المحمولة */
+@media (max-width: 768px) {
+    .container {
+        max-width: 100%;
+        padding: 0 1.5rem;
+    }
+
+    /* قائمة التنقل المتجاوبة */
+    .navbar {
+        flex-direction: column;
+        padding: 1rem 0;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        width: 100%;
+        gap: 1rem;
+        margin-top: 1.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--gray-200);
+    }
+
+    .nav-link {
+        width: 100%;
+        text-align: center;
+        padding: 0.75rem 0;
+        display: block;
+    }
+
+    /* المحتوى الرئيسي */
+    .hero {
+        min-height: auto;
+        padding: 6rem 0 4rem;
+        background-attachment: scroll;
+        /* Fix for mobile parallax issues */
+    }
+
+    .hero-title {
+        font-size: 2.75rem;
+        margin-bottom: 1rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.25rem;
+        margin-bottom: 2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+        gap: 1rem;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    /* الأقسام */
+    .section {
+        padding: 3rem 0;
+    }
+
+    .section-title {
+        font-size: 2rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .section-title::after {
+        width: 60px;
+        height: 3px;
+    }
+
+    /* شبكة المحتوى */
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+
+    .content-card {
+        margin: 0;
+    }
+
+    .card-image {
+        height: 200px;
+        font-size: 3rem;
+    }
+
+    .card-content {
+        padding: 1.5rem;
+    }
+
+    .card-title {
+        font-size: 1.25rem;
+    }
+
+    .card-actions {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    /* التذييل */
+    .footer {
+        padding: 3rem 0 1.5rem;
+        margin-top: 4rem;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        text-align: center;
+    }
+
+    .footer-section h3::after {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+    }
+
+    .footer-section a {
+        justify-content: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        padding-top: 1.5rem;
+        margin-top: 1.5rem;
+    }
+}
+
+/* التصميم المتجاوب للهواتف الصغيرة */
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2.25rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .section-title {
+        font-size: 1.75rem;
+        margin-bottom: 2rem;
+    }
+
+    .content-grid {
+        gap: 1.5rem;
+    }
+
+    .card-image {
+        height: 180px;
+        font-size: 2.5rem;
+    }
+
+    .card-content {
+        padding: 1.25rem;
+    }
+
+    .btn {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.95rem;
+    }
+
+    .logo {
+        font-size: 1.25rem;
+    }
+
+    .logo-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+}
+
+/* التصميم المتجاوب للشاشات الكبيرة جداً */
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1400px;
+    }
+
+    .hero-title {
+        font-size: 4.5rem;
+    }
+
+    .section-title {
+        font-size: 3rem;
+    }
+
+    .content-grid {
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 3rem;
+    }
+}
+
+/* تحسينات للتصميم المدمج */
+@media (max-height: 700px) {
+    .hero {
+        min-height: auto;
+        padding: 4rem 0;
+    }
+}
+
+/* تحسينات للوضع الأفقي */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero {
+        min-height: 100vh;
+        padding: 1rem 0;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .btn {
+        width: auto;
+        padding: 0.6rem 1.25rem;
+    }
+}

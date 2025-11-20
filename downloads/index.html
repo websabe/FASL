@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المواد التعليمية للتنزيل - دليل الإسعافات الأولية</title>
+    <meta name="description"
+        content="تحميل المواد التعليمية للإسعافات الأولية - كتيبات، صور، إنفوجرافيك، وأدوات تعليمية للطلاب">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Core Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+
+    <style>
+        /* Downloads Page Specific Styles */
+        .downloads-hero {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            padding: 4rem 0;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .downloads-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .download-filters {
+            background: var(--surface-color);
+            padding: 2rem;
+            border-radius: var(--border-radius-lg);
+            margin: 2rem 0;
+            box-shadow: var(--shadow-md);
+        }
+
+        .filter-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .filter-btn {
+            padding: 0.75rem 1.5rem;
+            border: 2px solid var(--primary-color);
+            background: transparent;
+            color: var(--primary-color);
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary-color);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .downloads-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .download-card {
+            background: var(--surface-color);
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .download-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .download-preview {
+            height: 200px;
+            background: var(--light-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .download-preview img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .download-card:hover .download-preview img {
+            transform: scale(1.05);
+        }
+
+        .download-icon {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: rgba(255, 255, 255, 0.9);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+
+        .download-info {
+            padding: 1.5rem;
+        }
+
+        .download-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .download-description {
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .download-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .download-actions {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .btn-download,
+        .btn-preview {
+            flex: 1;
+            padding: 0.75rem;
+            border: none;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .btn-download {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .btn-download:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        .btn-preview {
+            background: var(--light-bg);
+            color: var(--text-color);
+        }
+
+        .btn-preview:hover {
+            background: var(--border-color);
+            transform: translateY(-2px);
+        }
+
+        .usage-tips {
+            background: var(--light-bg);
+            padding: 3rem 0;
+            margin: 3rem 0;
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .tip-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-md);
+            text-align: center;
+        }
+
+        .tip-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 1.5rem;
+        }
+
+        .stats-section {
+            background: var(--primary-color);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+            margin: 3rem 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 900;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: var(--border-radius-lg);
+            max-width: 90vw;
+            max-height: 90vh;
+            overflow: auto;
+            position: relative;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--danger-color);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            z-index: 1001;
+        }
+
+        .modal-preview {
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .modal-preview img {
+            max-width: 100%;
+            height: auto;
+            border-radius: var(--border-radius);
+        }
+
+        @media (max-width: 768px) {
+            .downloads-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .filter-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .download-actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="../assets/images/logo.png" alt="شعار الموقع" class="logo">
+                <span class="brand-text">دليل الإسعافات الأولية</span>
+            </div>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="../about.html" class="nav-link">من نحن</a></li>
+                    <li><a href="../objectives.html" class="nav-link">الأهداف</a></li>
+                    <li class="nav-dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">المحتوى التعليمي <i
+                                class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="../articles/index.html" class="dropdown-link">المقالات</a></li>
+                            <li><a href="../videos/index.html" class="dropdown-link">الفيديوهات</a></li>
+                            <li><a href="../infographics/index.html" class="dropdown-link">الإنفوجرافيك</a></li>
+                            <li><a href="../activities/index.html" class="dropdown-link">الأنشطة</a></li>
+                            <li><a href="../quiz/index.html" class="dropdown-link">الاختبارات</a></li>
+                            <li><a href="index.html" class="dropdown-link">التحميلات</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../contact.html" class="nav-link">اتصل بنا</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="downloads-hero">
+        <div class="container">
+            <h1 class="hero-title">المواد التعليمية للتنزيل</h1>
+            <p class="hero-subtitle">احصل على جميع الموارد التعليمية للإسعافات الأولية بصيغ مختلفة</p>
+            <div class="hero-stats">
+                <span><i class="fas fa-download"></i> أكثر من 1000 عملية تحميل</span>
+                <span><i class="fas fa-file-pdf"></i> 25 ملفاً تعليمياً</span>
+                <span><i class="fas fa-users"></i> مستخدمون من جميع أنحاء العالم</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="container">
+        <div class="download-filters">
+            <h3 class="section-title text-center">تصفح حسب النوع</h3>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="pdf">ملفات PDF</button>
+                <button class="filter-btn" data-filter="image">صور</button>
+                <button class="filter-btn" data-filter="video">فيديو</button>
+                <button class="filter-btn" data-filter="audio">صوت</button>
+                <button class="filter-btn" data-filter="interactive">تفاعلي</button>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="ابحث عن مواد تعليمية..." class="form-input">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Downloads Grid -->
+    <section class="container">
+        <div class="downloads-grid" id="downloadsGrid">
+            <!-- PDF Files -->
+            <div class="download-card" data-category="pdf" data-title="دليل الإسعافات الأولية الكامل">
+                <div class="download-preview">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.medicine.manchester.ac.uk/f0e3e0a2e2d87c6febe2a3b2e4c2d4e2f0e3e0a2.jpg"
+                        alt="دليل الإسعافات الأولية">
+                    <div class="download-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                </div>
+                <div class="download-info">
+                    <h3 class="download-title">دليل الإسعافات الأولية الكامل</h3>
+                    <p class="download-description">دليل شامل يشرح أساسيات الإسعافات الأولية للأطفال مع أمثلة توضيحية
+                        وصور تعليمية.</p>
+                    <div class="download-meta">
+                        <span><i class="fas fa-file-pdf"></i> PDF - 2.5 ميجابايت</span>
+                        <span><i class="fas fa-download"></i> 245 تحميل</span>
+                    </div>
+                    <div class="download-actions">
+                        <button class="btn-download" onclick="downloadFile('first-aid-guide.pdf')">
+                            <i class="fas fa-download"></i> تحميل
+                        </button>
+                        <button class="btn-preview" onclick="previewFile('first-aid-guide-preview')">
+                            <i class="fas fa-eye"></i> معاينة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="download-card" data-category="pdf" data-title="بطاقات الإسعاف السريع">
+                <div class="download-preview">
+                    <img src="https://kimi-web-img.moonshot.cn/img/img.freepik.com/8a9c7b6d4e5f2a1b3c4d5e6f7a8b9c0d1e2f3a4b5.jpg"
+                        alt="بطاقات الإسعاف">
+                    <div class="download-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                </div>
+                <div class="download-info">
+                    <h3 class="download-title">بطاقات الإسعاف السريع</h3>
+                    <p class="download-description">بطاقات سريعة الحملة تحتوي على أهم خطوات الإسعاف لحالات الطوارئ
+                        الشائعة.</p>
+                    <div class="download-meta">
+                        <span><i class="fas fa-file-pdf"></i> PDF - 1.8 ميجابايت</span>
+                        <span><i class="fas fa-download"></i> 189 تحميل</span>
+                    </div>
+                    <div class="download-actions">
+                        <button class="btn-download" onclick="downloadFile('first-aid-cards.pdf')">
+                            <i class="fas fa-download"></i> تحميل
+                        </button>
+                        <button class="btn-preview" onclick="previewFile('first-aid-cards-preview')">
+                            <i class="fas fa-eye"></i> معاينة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image Files -->
+            <div class="download-card" data-category="image" data-title="إنفوجرافيك الإسعافات الأولية">
+                <div class="download-preview">
+                    <img src="https://kimi-web-img.moonshot.cn/img/cdn.dribbble.com/2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4.jpg"
+                        alt="إنفوجرافيك">
+                    <div class="download-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                </div>
+                <div class="download-info">
+                    <h3 class="download-title">إنفوجرافيك الإسعافات الأولية</h3>
+                    <p class="download-description">صورة تعليمية توضح خطوات الإسعاف بشكل مبسط وجذاب للأطفال.</p>
+                    <div class="download-meta">
+                        <span><i class="fas fa-image"></i> PNG - 3.2 ميجابايت</span>
+                        <span><i class="fas fa-download"></i> 312 تحميل</span>
+                    </div>
+                    <div class="download-actions">
+                        <button class="btn-download" onclick="downloadFile('first-aid-infographic.png')">
+                            <i class="fas fa-download"></i> تحميل
+                        </button>
+                        <button class="btn-preview" onclick="previewFile('first-aid-infographic-preview')">
+                            <i class="fas fa-eye"></i> معاينة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="download-card" data-category="image" data-title="بوستر التعامل مع الحروق">
+                <div class="download-preview">
+                    <img src="https://kimi-web-img.moonshot.cn/img/img.freepik.com/4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0.jpg"
+                        alt="بوستر الحروق">
+                    <div class="download-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                </div>
+                <div class="download-info">
+                    <h3 class="download-title">بوستر التعامل مع الحروق</h3>
+                    <p class="download-description">بوستر توضيحي يشرح خطوات الإسعاف الفوري للحروق بشكل مفصل.</p>
+                    <div class="download-meta">
+                        <span><i class="fas fa-image"></i> JPG - 1.5 ميجابايت</span>
+                        <span><i class="fas fa-download"></i> 167 تحميل</span>
+                    </div>
+                    <div class="download-actions">
+                        <button class="btn-download" onclick="downloadFile('burns-poster.jpg')">
+                            <i class="fas fa-download"></i> تحميل
+                        </button>
+                        <button class="btn-preview" onclick="previewFile('burns-poster-preview')">
+                            <i class="fas fa-eye"></i> معاينة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Files -->
+            <div class="download-card" data-category="video" data-title="فيديو الإسعاف من نزيف الأنف">
+                <div class="download-preview">
+                    <img src="https://kimi-web-img.moonshot.cn/img/img.freepik.com/6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4.jpg"
+                        alt="فيديو نزيف الأنف">
+                    <div class="download-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                </div>
+                <div class="download-info">
+                    <h3 class="download-title">فيديو الإسعاف من نزيف الأنف</h3>
+                    <p class="download-description">فيديو تعليمي قصير يشرح خطوات التعامل مع نزيف الأنف بطريقة صحيحة.</p>
+                    <div class="download-meta">
+                        <span><i class="fas fa-video"></i> MP4 - 8.5 ميجابايت</span>
+                        <span><i class="fas fa-download"></i> 423 تحميل</span>
+                    </div>
+                    <div class="download-actions">
+                        <button class="btn-download" onclick="downloadFile('nosebleed-video.mp4')">
+                            <i class="fas fa-download"></i> تحميل
+                        </button>
+                        <button class="btn-preview" onclick="previewFile('nosebleed-video-preview')">
+                            <i class="fas fa-eye"></i> معاينة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="download-card" data-category="video" data-title="فيديو الإنعاش القلبي للأطفال">
+                <div class="download-preview">
+                    <img src="https://kimi-web-img.moonshot.cn/img/img.freepik.com/8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6.jpg"
+                        alt="فيديو الإنعاش القلبي">
+                    <div class="download-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                </div>
+                <div class="download-info">
+                    <h3 class="download-title">فيديو الإنعاش القلبي للأطفال</h3>
+                    <p class="download-description">فيديو توضيحي لخطوات الإنعاش القلبي الرئوي المخصص للأطفال.</p>
+                    <div class="download-meta">
+                        <span><i class="fas fa-video"></i> MP4 - 12.3 ميجابايت</span>
+                        <span><i class="fas fa-download"></i> 567 تحميل</span>
+                    </div>
+                    <div class="download-actions">
+                        <button class="btn-download" onclick="downloadFile('cpr-video.mp4')">
+                            <i class="fas fa-download"></i> تحميل
+                        </button>
+                        <button class="btn-preview" onclick="previewFile('cpr-video-preview')">
+                            <i class="fas fa-eye"></i> معاينة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Audio Files -->
+            <div class="download-card" data-category="audio" data-title="تسجيل نصائح الإسعاف السريع">
+                <div class="download-preview">
+                    <img src="https://kimi-web-img.moonshot.cn/img/img.freepik.com/0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0.jpg"
+                        alt="تسجيل صوتي">
+                    <div class="download-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                </div>
+                <div class="download-info">
+                    <h3 class="download-title">تسجيل نصائح الإسعاف السريع</h3>
+                    <p class="download-description">تسجيل صوتي يشرح أهم نصائح الإسعاف السريع للحالات الطارئة.</p>
+                    <div class="download-meta">
+                        <span><i class="fas fa-headphones"></i> MP3 - 5.2 ميجابايت</span>
+                        <span><i class="fas fa-download"></i> 134 تحميل</span>
+                    </div>
+                    <div class="download-actions">
+                        <button class="btn-download" onclick="downloadFile('first-aid-tips.mp3')">
+                            <i class="fas fa-download"></i> تحميل
+                        </button>
+                        <button class="btn-preview" onclick="previewFile('first-aid-tips-preview')">
+                            <i class="fas fa-eye"></i> معاينة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Files -->
+            <div class="download-card" data-category="interactive" data-title="لعبة الإسعاف التفاعلية">
+                <div class="download-preview">
+                    <img src="https://kimi-web-img.moonshot.cn/img/img.freepik.com/2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2.jpg"
+                        alt="لعبة تفاعلية">
+                    <div class="download-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                </div>
+                <div class="download-info">
+                    <h3 class="download-title">لعبة الإسعاف التفاعلية</h3>
+                    <p class="download-description">لعبة تفاعلية تعليمية تساعد الأطفال على تعلم الإسعافات من خلال
+                        السيناريوهات.</p>
+                    <div class="download-meta">
+                        <span><i class="fas fa-gamepad"></i> HTML - 1.2 ميجابايت</span>
+                        <span><i class="fas fa-download"></i> 298 تحميل</span>
+                    </div>
+                    <div class="download-actions">
+                        <button class="btn-download" onclick="downloadFile('first-aid-game.html')">
+                            <i class="fas fa-download"></i> تحميل
+                        </button>
+                        <button class="btn-preview" onclick="previewFile('first-aid-game-preview')">
+                            <i class="fas fa-eye"></i> معاينة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="download-card" data-category="interactive" data-title="اختبار الإسعاف الذاتي">
+                <div class="download-preview">
+                    <img src="https://kimi-web-img.moonshot.cn/img/img.freepik.com/4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6.jpg"
+                        alt="اختبار تفاعلي">
+                    <div class="download-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                </div>
+                <div class="download-info">
+                    <h3 class="download-title">اختبار الإسعاف الذاتي</h3>
+                    <p class="download-description">اختبار تفاعلي يقيم معرفة الطالب بالإسعافات الأولية مع تقييم فوري.
+                    </p>
+                    <div class="download-meta">
+                        <span><i class="fas fa-tasks"></i> HTML - 0.8 ميجابايت</span>
+                        <span><i class="fas fa-download"></i> 156 تحميل</span>
+                    </div>
+                    <div class="download-actions">
+                        <button class="btn-download" onclick="downloadFile('self-test.html')">
+                            <i class="fas fa-download"></i> تحميل
+                        </button>
+                        <button class="btn-preview" onclick="previewFile('self-test-preview')">
+                            <i class="fas fa-eye"></i> معاينة
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-title">إحصائيات التحميلات</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="1247">0</span>
+                    <span class="stat-label">إجمالي التحميلات</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="25">0</span>
+                    <span class="stat-label">ملف متاح</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="8">0</span>
+                    <span class="stat-label">أنواع مختلفة</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="156">0</span>
+                    <span class="stat-label">مستخدم نشط</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Usage Tips Section -->
+    <section class="usage-tips">
+        <div class="container">
+            <h2 class="section-title text-center">نصائح الاستخدام</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <h3>طباعة المواد</h3>
+                    <p>اطبع البوسترات والبطاقات وضعها في مكان واضح للرجوع إليها بسرعة عند الحاجة.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>حفظ على الجوال</h3>
+                    <p>احفظ الملفات على هاتفك المحمول للوصول إليها في أي وقت وفي أي مكان.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3>مشاركة المعرفة</h3>
+                    <p>شارك المواد التعليمية مع الأصدقاء والعائلة لنشر الوعي بالإسعافات الأولية.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>التدريب المستمر</h3>
+                    <p>استخدم المواد بانتظام للحفاظ على مهاراتك محدثة وممارسة الإسعافات الأولية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preview Modal -->
+    <div class="modal" id="previewModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-preview" id="modalPreview">
+                <!-- Preview content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>دليل الإسعافات الأولية</h3>
+                    <p>منصة تعليمية متخصصة في تعليم الإسعافات الأولية للأطفال بطريقة مبسطة وممتعة.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li><a href="../about.html">من نحن</a></li>
+                        <li><a href="../objectives.html">الأهداف</a></li>
+                        <li><a href="../contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>المحتوى التعليمي</h4>
+                    <ul class="footer-links">
+                        <li><a href="../articles/index.html">المقالات</a></li>
+                        <li><a href="../videos/index.html">الفيديوهات</a></li>
+                        <li><a href="../infographics/index.html">الإنفوجرافيك</a></li>
+                        <li><a href="../activities/index.html">الأنشطة</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>معلومات التواصل</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> info@firstaid-edu.com</li>
+                        <li><i class="fas fa-phone"></i> +966 12 345 6789</li>
+                        <li><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 دليل الإسعافات الأولية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../assets/js/utils.js"></script>
+    <script src="../assets/js/main.js"></script>
+
+    <script>
+        // Downloads page specific functionality
+        class DownloadsManager {
+            constructor() {
+                this.downloads = [];
+                this.filteredDownloads = [];
+                this.currentFilter = 'all';
+                this.init();
+            }
+
+            init() {
+                this.setupEventListeners();
+                this.animateStats();
+                this.loadDownloadsData();
+            }
+
+            setupEventListeners() {
+                // Filter buttons
+                const filterButtons = document.querySelectorAll('.filter-btn');
+                filterButtons.forEach(btn => {
+                    btn.addEventListener('click', (e) => {
+                        this.handleFilter(e.target.dataset.filter);
+                    });
+                });
+
+                // Search input
+                const searchInput = document.getElementById('searchInput');
+                searchInput.addEventListener('input', (e) => {
+                    this.handleSearch(e.target.value);
+                });
+            }
+
+            handleFilter(filter) {
+                // Update active button
+                document.querySelectorAll('.filter-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+                document.querySelector(`[data-filter="${filter}"]`).classList.add('active');
+
+                this.currentFilter = filter;
+                this.filterDownloads();
+            }
+
+            handleSearch(query) {
+                this.searchQuery = query.toLowerCase();
+                this.filterDownloads();
+            }
+
+            filterDownloads() {
+                const cards = document.querySelectorAll('.download-card');
+
+                cards.forEach(card => {
+                    const category = card.dataset.category;
+                    const title = card.dataset.title.toLowerCase();
+
+                    const matchesFilter = this.currentFilter === 'all' || category === this.currentFilter;
+                    const matchesSearch = !this.searchQuery || title.includes(this.searchQuery);
+
+                    if (matchesFilter && matchesSearch) {
+                        card.style.display = 'block';
+                        card.style.animation = 'fadeInUp 0.5s ease';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            }
+
+            animateStats() {
+                const statNumbers = document.querySelectorAll('.stat-number');
+
+                const observerOptions = {
+                    threshold: 0.5,
+                    rootMargin: '0px 0px -100px 0px'
+                };
+
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            this.animateNumber(entry.target);
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, observerOptions);
+
+                statNumbers.forEach(stat => observer.observe(stat));
+            }
+
+            animateNumber(element) {
+                const target = parseInt(element.dataset.count);
+                const duration = 2000;
+                const step = target / (duration / 16);
+                let current = 0;
+
+                const timer = setInterval(() => {
+                    current += step;
+                    if (current >= target) {
+                        current = target;
+                        clearInterval(timer);
+                    }
+                    element.textContent = Math.floor(current);
+                }, 16);
+            }
+
+            loadDownloadsData() {
+                // Simulate loading download statistics
+                setTimeout(() => {
+                    this.updateDownloadCounts();
+                }, 1000);
+            }
+
+            updateDownloadCounts() {
+                // This would typically fetch real data from a server
+                console.log('Download statistics updated');
+            }
+        }
+
+        // Global functions for download actions
+        function downloadFile(filename) {
+            // Simulate download action
+            showNotification(`جاري تحميل الملف: ${filename}`, 'success');
+
+            // Update download count
+            const card = event.target.closest('.download-card');
+            const metaSpan = card.querySelector('.download-meta span:last-child');
+            const currentCount = parseInt(metaSpan.textContent.match(/\d+/)[0]);
+            metaSpan.innerHTML = `<i class="fas fa-download"></i> ${currentCount + 1} تحميل`;
+
+            // In a real application, this would trigger an actual download
+            setTimeout(() => {
+                const link = document.createElement('a');
+                link.href = '#';
+                link.download = filename;
+                link.click();
+            }, 1000);
+        }
+
+        function previewFile(previewId) {
+            const modal = document.getElementById('previewModal');
+            const modalPreview = document.getElementById('modalPreview');
+
+            // Simulate preview content based on file type
+            let previewContent = '';
+
+            if (previewId.includes('guide')) {
+                previewContent = `
+                    <h3>معاينة دليل الإسعافات الأولية</h3>
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.medicine.manchester.ac.uk/f0e3e0a2e2d87c6febe2a3b2e4c2d4e2f0e3e0a2.jpg" alt="معاينة الدليل">
+                    <p>هذا هو جزء من دليل الإسعافات الأولية الشامل...</p>
+                `;
+            } else if (previewId.includes('infographic')) {
+                previewContent = `
+                    <h3>معاينة الإنفوجرافيك</h3>
+                    <img src="https://kimi-web-img.moonshot.cn/img/cdn.dribbble.com/2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4.jpg" alt="معاينة الإنفوجرافيك">
+                    <p>إنفوجرافيك تعليمي يوضح خطوات الإسعاف...</p>
+                `;
+            } else {
+                previewContent = `
+                    <h3>المعاينة غير متاحة</h3>
+                    <p>عذراً، معاينة هذا الملف غير متاحة حالياً.</p>
+                `;
+            }
+
+            modalPreview.innerHTML = previewContent;
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('previewModal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('previewModal').addEventListener('click', (e) => {
+            if (e.target.id === 'previewModal') {
+                closeModal();
+            }
+        });
+
+        // Initialize downloads manager
+        document.addEventListener('DOMContentLoaded', () => {
+            new DownloadsManager();
+        });
+    </script>
+</body>
+
+</html>

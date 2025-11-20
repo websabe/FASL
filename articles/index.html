@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المقالات التعليمية - إسعافك ينقذ حياتي</title>
+    <meta name="description" content="تعلم الإسعافات الأولية من خلال مقالات مبسطة ومصورة تناسب طلاب المرحلة الابتدائية">
+
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ملفات CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+
+    <!-- أيقونة الموقع -->
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+</head>
+
+<body>
+    <!-- رأس الصفحة -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <span>إسعافك ينقذ حياتي</span>
+            </a>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="../about.html" class="nav-link">من نحن</a></li>
+                <li><a href="../objectives.html" class="nav-link">الأهداف</a></li>
+                <li><a href="index.html" class="nav-link active">المقالات</a></li>
+                <li><a href="../videos/" class="nav-link">الفيديوهات</a></li>
+                <li><a href="../infographics/" class="nav-link">الإنفوجرافيك</a></li>
+                <li><a href="../activities/" class="nav-link">الأنشطة</a></li>
+                <li><a href="../quiz/" class="nav-link">الاختبار</a></li>
+                <li><a href="../contact.html" class="nav-link">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- قسم الصفحة الرئيسية -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title animate-fadeInDown">المقالات التعليمية</h1>
+                <p class="page-subtitle animate-fadeInUp animate-delay-200">
+                    تعلم الإسعافات الأولية من خلال مقالات مبسطة ومصورة
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم تصفية المقالات -->
+    <section class="section">
+        <div class="container">
+            <div class="articles-filter scroll-reveal">
+                <div class="filter-group">
+                    <label for="category-filter">التصنيف:</label>
+                    <select id="category-filter">
+                        <option value="all">جميع التصنيفات</option>
+                        <option value="basic">أساسيات الإسعاف</option>
+                        <option value="wounds">الجروح والكدمات</option>
+                        <option value="burns">الحروق</option>
+                        <option value="bleeding">النزيف</option>
+                        <option value="emergency">الطوارئ</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="level-filter">المستوى:</label>
+                    <select id="level-filter">
+                        <option value="all">جميع المستويات</option>
+                        <option value="beginner">مبتدئ</option>
+                        <option value="intermediate">متوسط</option>
+                        <option value="advanced">متقدم</option>
+                    </select>
+                </div>
+
+                <div class="search-group">
+                    <input type="text" id="search-input" placeholder="ابحث عن مقال...">
+                    <button type="button" class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المقالات -->
+    <section class="section" style="background: var(--gray-100);">
+        <div class="container">
+            <div class="articles-grid" id="articlesGrid">
+                <!-- مقال 1 -->
+                <article class="article-card scroll-reveal animate-delay-100" data-category="basic"
+                    data-level="beginner">
+                    <div class="article-image">
+                        <i class="fas fa-first-aid"></i>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="category-tag">أساسيات الإسعاف</span>
+                            <span class="level-badge beginner">مبتدئ</span>
+                        </div>
+                        <h3 class="article-title">ما هي الإسعافات الأولية؟</h3>
+                        <p class="article-excerpt">
+                            تعلم المفهوم الأساسي للإسعافات الأولية وأهميتها في حياتنا اليومية،
+                            ومتى وكيف يجب أن نستخدمها.
+                        </p>
+                        <div class="article-footer">
+                            <div class="article-stats">
+                                <span><i class="fas fa-eye"></i> 1,234</span>
+                                <span><i class="fas fa-clock"></i> 5 دقائق</span>
+                            </div>
+                            <a href="article-detail.html" class="read-more-btn">
+                                قراءة المزيد
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- مقال 2 -->
+                <article class="article-card scroll-reveal animate-delay-200" data-category="wounds"
+                    data-level="beginner">
+                    <div class="article-image">
+                        <i class="fas fa-band-aid"></i>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="category-tag">الجروح والكدمات</span>
+                            <span class="level-badge beginner">مبتدئ</span>
+                        </div>
+                        <h3 class="article-title">كيفية التعامل مع الجروح البسيطة</h3>
+                        <p class="article-excerpt">
+                            خطوات سهلة وبسيطة لمعالجة الجروح البسيطة في المنزل،
+                            مع تعلم كيفية استخدام الضمادات بشكل صحيح.
+                        </p>
+                        <div class="article-footer">
+                            <div class="article-stats">
+                                <span><i class="fas fa-eye"></i> 987</span>
+                                <span><i class="fas fa-clock"></i> 7 دقائق</span>
+                            </div>
+                            <a href="article-detail.html" class="read-more-btn">
+                                قراءة المزيد
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- مقال 3 -->
+                <article class="article-card scroll-reveal animate-delay-300" data-category="burns"
+                    data-level="intermediate">
+                    <div class="article-image">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="category-tag">الحروق</span>
+                            <span class="level-badge intermediate">متوسط</span>
+                        </div>
+                        <h3 class="article-title">الإسعافات الأولية للحروق الخفيفة</h3>
+                        <p class="article-excerpt">
+                            تعلم كيفية التعامل مع الحروق الخفيفة وما يجب فعله وما لا يجب فعله
+                            عند تعرض أحدهم لحروق بسيطة.
+                        </p>
+                        <div class="article-footer">
+                            <div class="article-stats">
+                                <span><i class="fas fa-eye"></i> 756</span>
+                                <span><i class="fas fa-clock"></i> 6 دقائق</span>
+                            </div>
+                            <a href="article-detail.html" class="read-more-btn">
+                                قراءة المزيد
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- مقال 4 -->
+                <article class="article-card scroll-reveal animate-delay-400" data-category="bleeding"
+                    data-level="beginner">
+                    <div class="article-image">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="category-tag">النزيف</span>
+                            <span class="level-badge beginner">مبتدئ</span>
+                        </div>
+                        <h3 class="article-title">ما يجب فعله عند نزيف الأنف</h3>
+                        <p class="article-excerpt">
+                            خطوات سريعة وفعالة لإيقاف نزيف الأنف، مع تعلم الأسباب الشائعة
+                            وكيفية الوقاية منها.
+                        </p>
+                        <div class="article-footer">
+                            <div class="article-stats">
+                                <span><i class="fas fa-eye"></i> 543</span>
+                                <span><i class="fas fa-clock"></i> 4 دقائق</span>
+                            </div>
+                            <a href="article-detail.html" class="read-more-btn">
+                                قراءة المزيد
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- مقال 5 -->
+                <article class="article-card scroll-reveal animate-delay-500" data-category="emergency"
+                    data-level="intermediate">
+                    <div class="article-image">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="category-tag">الطوارئ</span>
+                            <span class="level-badge intermediate">متوسط</span>
+                        </div>
+                        <h3 class="article-title">كيفية الاتصال بخدمات الطوارئ</h3>
+                        <p class="article-excerpt">
+                            تعلم الأرقام المهمة وكيفية طلب المساعدة بشكل صحيح،
+                            مع معرفة المعلومات المطلوبة عند الاتصال.
+                        </p>
+                        <div class="article-footer">
+                            <div class="article-stats">
+                                <span><i class="fas fa-eye"></i> 432</span>
+                                <span><i class="fas fa-clock"></i> 5 دقائق</span>
+                            </div>
+                            <a href="article-detail.html" class="read-more-btn">
+                                قراءة المزيد
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- مقال 6 -->
+                <article class="article-card scroll-reveal animate-delay-600" data-category="basic"
+                    data-level="beginner">
+                    <div class="article-image">
+                        <i class="fas fa-medkit"></i>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="category-tag">أساسيات الإسعاف</span>
+                            <span class="level-badge beginner">مبتدئ</span>
+                        </div>
+                        <h3 class="article-title">محتويات صندوق الإسعافات الأولية</h3>
+                        <p class="article-excerpt">
+                            تعرف على الأدوات الأساسية التي يجب أن تكون في كل صندوق إسعافات،
+                            وكيفية استخدام كل أداة بشكل صحيح.
+                        </p>
+                        <div class="article-footer">
+                            <div class="article-stats">
+                                <span><i class="fas fa-eye"></i> 621</span>
+                                <span><i class="fas fa-clock"></i> 8 دقائق</span>
+                            </div>
+                            <a href="article-detail.html" class="read-more-btn">
+                                قراءة المزيد
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- مقال 7 -->
+                <article class="article-card scroll-reveal animate-delay-700" data-category="wounds"
+                    data-level="intermediate">
+                    <div class="article-image">
+                        <i class="fas fa-hand-paper"></i>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="category-tag">الجروح والكدمات</span>
+                            <span class="level-badge intermediate">متوسط</span>
+                        </div>
+                        <h3 class="article-title">الكدمات والرضوض - كيفية التعامل معها</h3>
+                        <p class="article-excerpt">
+                            تعلم الفرق بين الكدمات والرضوض، وكيفية تخفيف الألم والتورم
+                            باستخدام طرق بسيطة ومتوفرة في كل منزل.
+                        </p>
+                        <div class="article-footer">
+                            <div class="article-stats">
+                                <span><i class="fas fa-eye"></i> 389</span>
+                                <span><i class="fas fa-clock"></i> 6 دقائق</span>
+                            </div>
+                            <a href="article-detail.html" class="read-more-btn">
+                                قراءة المزيد
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- مقال 8 -->
+                <article class="article-card scroll-reveal animate-delay-800" data-category="emergency"
+                    data-level="advanced">
+                    <div class="article-image">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="category-tag">الطوارئ</span>
+                            <span class="level-badge advanced">متقدم</span>
+                        </div>
+                        <h3 class="article-title">المواقف الطارئة - ما يجب فعله وما لا يجب</h3>
+                        <p class="article-excerpt">
+                            دليل شامل للتعامل مع المواقف الطارئة، مع تعلم كيفية الحفاظ على الهدوء
+                            واتخاذ القرار الصحيح في الوقت المناسب.
+                        </p>
+                        <div class="article-footer">
+                            <div class="article-stats">
+                                <span><i class="fas fa-eye"></i> 298</span>
+                                <span><i class="fas fa-clock"></i> 10 دقائق</span>
+                            </div>
+                            <a href="article-detail.html" class="read-more-btn">
+                                قراءة المزيد
+                                <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- زر تحميل المزيد -->
+            <div class="load-more-container">
+                <button class="load-more-btn" id="loadMoreBtn">
+                    <i class="fas fa-plus"></i>
+                    تحميل المزيد من المقالات
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-heartbeat"></i> إسعافك ينقذ حياتي</h3>
+                    <p>
+                        موقع تعليمي متخصص في تعليم الإسعافات الأولية للطلاب بطريقة مبسطة وممتعة،
+                        بهدف نشر الوعي الصحي وحماية الأطفال من الحوادث اليومية.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li><a href="../about.html">من نحن</a></li>
+                        <li><a href="../objectives.html">الأهداف</a></li>
+                        <li><a href="../contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>المحتوى التعليمي</h3>
+                    <ul>
+                        <li><a href="index.html">المقالات</a></li>
+                        <li><a href="../videos/">الفيديوهات</a></li>
+                        <li><a href="../infographics/">الإنفوجرافيك</a></li>
+                        <li><a href="../activities/">الأنشطة</a></li>
+                        <li><a href="../quiz/">الاختبار</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <p><i class="fas fa-envelope"></i> info@firstaid-edu.com</p>
+                    <p><i class="fas fa-phone"></i> 0123456789</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 إسعافك ينقذ حياتي. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ملفات JavaScript -->
+    <script src="../assets/js/utils.js"></script>
+    <script src="../assets/js/main.js"></script>
+
+    <script>
+        // أنماط إضافية لصفحة المقالات
+        const articlesStyles = document.createElement('style');
+        articlesStyles.textContent = `
+            .page-hero {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                padding: 8rem 0 4rem;
+                color: white;
+                text-align: center;
+            }
+            
+            .page-title {
+                font-size: 3rem;
+                font-weight: 700;
+                margin-bottom: 1rem;
+            }
+            
+            .page-subtitle {
+                font-size: 1.25rem;
+                opacity: 0.9;
+            }
+            
+            .articles-filter {
+                background: white;
+                padding: 2rem;
+                border-radius: 12px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                display: flex;
+                gap: 2rem;
+                align-items: center;
+                flex-wrap: wrap;
+            }
+            
+            .filter-group {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+            }
+            
+            .filter-group label {
+                font-weight: 600;
+                color: var(--dark-color);
+            }
+            
+            .filter-group select {
+                padding: 0.5rem 1rem;
+                border: 2px solid var(--gray-200);
+                border-radius: 8px;
+                font-family: var(--font-primary);
+                background: white;
+                cursor: pointer;
+            }
+            
+            .search-group {
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                margin-right: auto;
+            }
+            
+            .search-group input {
+                padding: 0.5rem 1rem;
+                border: 2px solid var(--gray-200);
+                border-radius: 8px;
+                font-family: var(--font-primary);
+                width: 250px;
+            }
+            
+            .search-btn {
+                background: var(--primary-color);
+                color: white;
+                border: none;
+                padding: 0.5rem 1rem;
+                border-radius: 8px;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+            }
+            
+            .search-btn:hover {
+                background: var(--secondary-color);
+            }
+            
+            .articles-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+                gap: 2rem;
+                margin-bottom: 3rem;
+            }
+            
+            .article-card {
+                background: white;
+                border-radius: 12px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                overflow: hidden;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            
+            .article-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            }
+            
+            .article-image {
+                height: 200px;
+                background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                font-size: 3rem;
+            }
+            
+            .article-content {
+                padding: 2rem;
+            }
+            
+            .article-meta {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 1rem;
+            }
+            
+            .category-tag {
+                background: var(--primary-color);
+                color: white;
+                padding: 0.25rem 0.75rem;
+                border-radius: 20px;
+                font-size: 0.8rem;
+                font-weight: 500;
+            }
+            
+            .level-badge {
+                padding: 0.25rem 0.75rem;
+                border-radius: 20px;
+                font-size: 0.8rem;
+                font-weight: 500;
+            }
+            
+            .level-badge.beginner {
+                background: #fef3c7;
+                color: #92400e;
+            }
+            
+            .level-badge.intermediate {
+                background: #dbeafe;
+                color: #1e40af;
+            }
+            
+            .level-badge.advanced {
+                background: #d1fae5;
+                color: #065f46;
+            }
+            
+            .article-title {
+                font-size: 1.25rem;
+                color: var(--dark-color);
+                margin-bottom: 1rem;
+                line-height: 1.4;
+            }
+            
+            .article-excerpt {
+                color: var(--gray-600);
+                line-height: 1.6;
+                margin-bottom: 1.5rem;
+            }
+            
+            .article-footer {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            
+            .article-stats {
+                display: flex;
+                gap: 1rem;
+                color: var(--gray-500);
+                font-size: 0.9rem;
+            }
+            
+            .article-stats span {
+                display: flex;
+                align-items: center;
+                gap: 0.25rem;
+            }
+            
+            .read-more-btn {
+                background: var(--primary-color);
+                color: white;
+                padding: 0.5rem 1rem;
+                border-radius: 8px;
+                text-decoration: none;
+                font-size: 0.9rem;
+                font-weight: 500;
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                transition: all 0.3s ease;
+            }
+            
+            .read-more-btn:hover {
+                background: var(--secondary-color);
+                transform: translateX(-2px);
+            }
+            
+            .load-more-container {
+                text-align: center;
+                margin-top: 3rem;
+            }
+            
+            .load-more-btn {
+                background: transparent;
+                color: var(--primary-color);
+                border: 2px solid var(--primary-color);
+                padding: 0.75rem 2rem;
+                border-radius: 8px;
+                font-size: 1rem;
+                font-weight: 600;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                margin: 0 auto;
+                transition: all 0.3s ease;
+            }
+            
+            .load-more-btn:hover {
+                background: var(--primary-color);
+                color: white;
+            }
+            
+            @media (max-width: 768px) {
+                .page-title {
+                    font-size: 2.5rem;
+                }
+                
+                .articles-filter {
+                    flex-direction: column;
+                    align-items: stretch;
+                    gap: 1rem;
+                }
+                
+                .filter-group {
+                    flex-direction: column;
+                    align-items: stretch;
+                }
+                
+                .filter-group select {
+                    width: 100%;
+                }
+                
+                .search-group {
+                    width: 100%;
+                    margin-right: 0;
+                }
+                
+                .search-group input {
+                    width: 100%;
+                    flex: 1;
+                }
+                
+                .articles-grid {
+                    grid-template-columns: 1fr;
+                    gap: 1.5rem;
+                }
+                
+                .article-content {
+                    padding: 1.5rem;
+                }
+                
+                .social-media-grid {
+                    grid-template-columns: repeat(2, 1fr);
+                    gap: 1rem;
+                }
+            }
+        `;
+        document.head.appendChild(articlesStyles);
+
+        // وظائف JavaScript للصفحة
+        document.addEventListener('DOMContentLoaded', () => {
+            // تصفية المقالات
+            const categoryFilter = document.getElementById('category-filter');
+            const levelFilter = document.getElementById('level-filter');
+            const searchInput = document.getElementById('search-input');
+            const articlesGrid = document.getElementById('articlesGrid');
+            const loadMoreBtn = document.getElementById('loadMoreBtn');
+
+            let allArticles = Array.from(articlesGrid.querySelectorAll('.article-card'));
+            let visibleArticles = 6; // عدد المقالات الظاهرة
+
+            // تهيئة العرض
+            function initializeArticles() {
+                allArticles.forEach((article, index) => {
+                    if (index < visibleArticles) {
+                        article.style.display = 'block';
+                    } else {
+                        article.style.display = 'none';
+                    }
+                });
+                updateLoadMoreButton();
+            }
+
+            // تصفية المقالات
+            function filterArticles() {
+                const selectedCategory = categoryFilter.value;
+                const selectedLevel = levelFilter.value;
+                const searchTerm = searchInput.value.toLowerCase();
+
+                let visibleCount = 0;
+
+                allArticles.forEach(article => {
+                    const category = article.dataset.category;
+                    const level = article.dataset.level;
+                    const title = article.querySelector('.article-title').textContent.toLowerCase();
+                    const excerpt = article.querySelector('.article-excerpt').textContent.toLowerCase();
+
+                    const categoryMatch = selectedCategory === 'all' || category === selectedCategory;
+                    const levelMatch = selectedLevel === 'all' || level === selectedLevel;
+                    const searchMatch = searchTerm === '' || title.includes(searchTerm) || excerpt.includes(searchTerm);
+
+                    if (categoryMatch && levelMatch && searchMatch) {
+                        if (visibleCount < visibleArticles) {
+                            article.style.display = 'block';
+                            visibleCount++;
+                        } else {
+                            article.style.display = 'none';
+                        }
+                    } else {
+                        article.style.display = 'none';
+                    }
+                });
+
+                updateLoadMoreButton();
+            }
+
+            // تحديث زر تحميل المزيد
+            function updateLoadMoreButton() {
+                const visibleArticlesCount = Array.from(allArticles)
+                    .filter(article => article.style.display !== 'none').length;
+
+                if (visibleArticlesCount < allArticles.length) {
+                    loadMoreBtn.style.display = 'flex';
+                } else {
+                    loadMoreBtn.style.display = 'none';
+                }
+            }
+
+            // تحميل المزيد من المقالات
+            function loadMoreArticles() {
+                visibleArticles += 3;
+                filterArticles();
+            }
+
+            // ربط الأحداث
+            categoryFilter.addEventListener('change', filterArticles);
+            levelFilter.addEventListener('change', filterArticles);
+            searchInput.addEventListener('input', filterArticles);
+            loadMoreBtn.addEventListener('click', loadMoreArticles);
+
+            // تهيئة الصفحة
+            initializeArticles();
+        });
+    </script>
+</body>
+
+</html>

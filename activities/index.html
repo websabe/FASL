@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأنشطة التفاعلية - إسعافك ينقذ حياتي</title>
+    <meta name="description" content="شارك في أنشطة تفاعلية ممتعة تساعدك على تطبيق ما تعلمته من الإسعافات الأولية">
+
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ملفات CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+
+    <!-- أيقونة الموقع -->
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+</head>
+
+<body>
+    <!-- رأس الصفحة -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <span>إسعافك ينقذ حياتي</span>
+            </a>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="../about.html" class="nav-link">من نحن</a></li>
+                <li><a href="../objectives.html" class="nav-link">الأهداف</a></li>
+                <li><a href="../articles/" class="nav-link">المقالات</a></li>
+                <li><a href="../videos/" class="nav-link">الفيديوهات</a></li>
+                <li><a href="../infographics/" class="nav-link">الإنفوجرافيك</a></li>
+                <li><a href="index.html" class="nav-link active">الأنشطة</a></li>
+                <li><a href="../quiz/" class="nav-link">الاختبار</a></li>
+                <li><a href="../contact.html" class="nav-link">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- قسم الصفحة الرئيسية -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title animate-fadeInDown">الأنشطة التفاعلية</h1>
+                <p class="page-subtitle animate-fadeInUp animate-delay-200">
+                    طبق ما تعلمته من خلال أنشطة ممتعة وتحديات مثيرة
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم النشاط التفاعلي الرئيسي -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">نشاط اليوم</h2>
+            <div class="featured-activity scroll-reveal animate-delay-200">
+                <div class="activity-header">
+                    <div class="activity-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="activity-info">
+                        <h3>ماذا تفعل لو...؟</h3>
+                        <p>اختبر قدرتك على اتخاذ القرار الصحيح في المواقف المختلفة</p>
+                        <div class="activity-meta">
+                            <span class="difficulty-badge medium">متوسط</span>
+                            <span><i class="fas fa-clock"></i> 10 دقائق</span>
+                            <span><i class="fas fa-users"></i> 1,234 مشارك</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="activity-content">
+                    <div class="scenario-section">
+                        <div class="scenario-card">
+                            <div class="scenario-image">
+                                <i class="fas fa-child"></i>
+                            </div>
+                            <div class="scenario-text">
+                                <h4>السيناريو الأول:</h4>
+                                <p>أثناء اللعب في المدرسة، أصاب أحد أصدقائك جرح بسيط في يده وبدأ ينزف قليلاً. ماذا تفعل؟
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="choices-section">
+                            <h4>اختر الإجراء الصحيح:</h4>
+                            <div class="choices-grid">
+                                <button class="choice-card" data-choice="panic" data-correct="false">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    <span>أبدأ بالصراخ وأستنجد بالمعلم فوراً</span>
+                                </button>
+
+                                <button class="choice-card" data-choice="clean" data-correct="true">
+                                    <i class="fas fa-hands-wash"></i>
+                                    <span>أطلب منه غسل الجرح بالماء النظيف</span>
+                                </button>
+
+                                <button class="choice-card" data-choice="ignore" data-correct="false">
+                                    <i class="fas fa-eye-slash"></i>
+                                    <span>أخبره أن الجرح بسيط ولا يحتاج لشيء</span>
+                                </button>
+
+                                <button class="choice-card" data-choice="bandage" data-correct="partial">
+                                    <i class="fas fa-band-aid"></i>
+                                    <span>أضع عليه ضمادة فوراً</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="feedback-section" id="feedbackSection">
+                            <div class="feedback-placeholder">
+                                <i class="fas fa-lightbulb"></i>
+                                <p>اختر أحد الخيارات أعلاه لمعرفة التغذية الراجعة</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم قائمة الأنشطة -->
+    <section class="section" style="background: var(--gray-100);">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">جميع الأنشطة</h2>
+            <div class="activities-grid">
+                <!-- نشاط 1 -->
+                <div class="activity-card scroll-reveal animate-delay-100">
+                    <div class="activity-header-card">
+                        <div class="activity-icon-card">
+                            <i class="fas fa-puzzle-piece"></i>
+                        </div>
+                        <div class="activity-info-card">
+                            <h3>ترتيب الخطوات</h3>
+                            <p>رتب خطوات الإسعافات الأولية بالترتيب الصحيح</p>
+                            <div class="activity-meta-card">
+                                <span class="difficulty-badge easy">سهل</span>
+                                <span><i class="fas fa-clock"></i> 5 دقائق</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="start-activity-btn">
+                        <i class="fas fa-play"></i>
+                        ابدأ النشاط
+                    </button>
+                </div>
+
+                <!-- نشاط 2 -->
+                <div class="activity-card scroll-reveal animate-delay-200">
+                    <div class="activity-header-card">
+                        <div class="activity-icon-card">
+                            <i class="fas fa-memory"></i>
+                        </div>
+                        <div class="activity-info-card">
+                            <h3>لعبة الذاكرة</h3>
+                            <p>طابق أدوات الإسعافات الأولية مع استخداماتها</p>
+                            <div class="activity-meta-card">
+                                <span class="difficulty-badge medium">متوسط</span>
+                                <span><i class="fas fa-clock"></i> 8 دقائق</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="start-activity-btn">
+                        <i class="fas fa-play"></i>
+                        ابدأ النشاط
+                    </button>
+                </div>
+
+                <!-- نشاط 3 -->
+                <div class="activity-card scroll-reveal animate-delay-300">
+                    <div class="activity-header-card">
+                        <div class="activity-icon-card">
+                            <i class="fas fa-crosshairs"></i>
+                        </div>
+                        <div class="activity-info-card">
+                            <h3>أين الطرف؟</h3>
+                            <p>حدد مواقع الإصابات على الجسم</p>
+                            <div class="activity-meta-card">
+                                <span class="difficulty-badge easy">سهل</span>
+                                <span><i class="fas fa-clock"></i> 6 دقائق</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="start-activity-btn">
+                        <i class="fas fa-play"></i>
+                        ابدأ النشاط
+                    </button>
+                </div>
+
+                <!-- نشاط 4 -->
+                <div class="activity-card scroll-reveal animate-delay-400">
+                    <div class="activity-header-card">
+                        <div class="activity-icon-card">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="activity-info-card">
+                            <h3>سيناريوهات متعددة</h3>
+                            <p>اختبر نفسك في 10 مواقف مختلفة</p>
+                            <div class="activity-meta-card">
+                                <span class="difficulty-badge hard">صعب</span>
+                                <span><i class="fas fa-clock"></i> 15 دقائق</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="start-activity-btn">
+                        <i class="fas fa-play"></i>
+                        ابدأ النشاط
+                    </button>
+                </div>
+
+                <!-- نشاط 5 -->
+                <div class="activity-card scroll-reveal animate-delay-500">
+                    <div class="activity-header-card">
+                        <div class="activity-icon-card">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="activity-info-card">
+                            <h3>العد التنازلي</h3>
+                            <p>اختبر سرعة رد فعلك في المواقف الطارئة</p>
+                            <div class="activity-meta-card">
+                                <span class="difficulty-badge medium">متوسط</span>
+                                <span><i class="fas fa-clock"></i> 7 دقائق</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="start-activity-btn">
+                        <i class="fas fa-play"></i>
+                        ابدأ النشاط
+                    </button>
+                </div>
+
+                <!-- نشاط 6 -->
+                <div class="activity-card scroll-reveal animate-delay-600">
+                    <div class="activity-header-card">
+                        <div class="activity-icon-card">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="activity-info-card">
+                            <h3>تحدى الأصدقاء</h3>
+                            <p>تنافس مع أصدقائك في الإسعافات الأولية</p>
+                            <div class="activity-meta-card">
+                                <span class="difficulty-badge hard">صعب</span>
+                                <span><i class="fas fa-clock"></i> 12 دقائق</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="start-activity-btn">
+                        <i class="fas fa-play"></i>
+                        ابدأ النشاط
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الإحصائيات -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">إنجازاتك</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card scroll-reveal animate-delay-100">
+                    <div class="achievement-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <div class="achievement-number">5</div>
+                    <div class="achievement-label">أنشطة مكتملة</div>
+                </div>
+
+                <div class="achievement-card scroll-reveal animate-delay-200">
+                    <div class="achievement-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="achievement-number">85%</div>
+                    <div class="achievement-label">متوسط النجاح</div>
+                </div>
+
+                <div class="achievement-card scroll-reveal animate-delay-300">
+                    <div class="achievement-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <div class="achievement-number">3</div>
+                    <div class="achievement-label">أيام متتالية</div>
+                </div>
+
+                <div class="achievement-card scroll-reveal animate-delay-400">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="achievement-number">2</div>
+                    <div class="achievement-label">شارات مكتسبة</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التحديات اليومية -->
+    <section class="section" style="background: var(--gray-100);">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">التحديات اليومية</h2>
+            <div class="daily-challenges">
+                <div class="challenge-card scroll-reveal animate-delay-100">
+                    <div class="challenge-header">
+                        <div class="challenge-icon">
+                            <i class="fas fa-calendar-day"></i>
+                        </div>
+                        <div class="challenge-info">
+                            <h3>تحدي اليوم</h3>
+                            <p class="challenge-date">20 نوفمبر 2024</p>
+                        </div>
+                        <div class="challenge-status">
+                            <span class="status-badge pending">قيد الانتظار</span>
+                        </div>
+                    </div>
+                    <div class="challenge-content">
+                        <p>اختبر معرفتك بأرقام الطوارئ المهمة في بلدك</p>
+                        <div class="challenge-stats">
+                            <span><i class="fas fa-clock"></i> 3 دقائق</span>
+                            <span><i class="fas fa-coins"></i> 50 نقطة</span>
+                        </div>
+                    </div>
+                    <button class="challenge-btn">
+                        <i class="fas fa-bolt"></i>
+                        ابدأ التحدي
+                    </button>
+                </div>
+
+                <div class="challenge-card completed scroll-reveal animate-delay-200">
+                    <div class="challenge-header">
+                        <div class="challenge-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="challenge-info">
+                            <h3>تحدي الأمس</h3>
+                            <p class="challenge-date">19 نوفمبر 2024</p>
+                        </div>
+                        <div class="challenge-status">
+                            <span class="status-badge completed">مكتمل</span>
+                        </div>
+                    </div>
+                    <div class="challenge-content">
+                        <p>اختبر معرفتك بأنواع الجروح وكيفية التعامل معها</p>
+                        <div class="challenge-stats">
+                            <span><i class="fas fa-percentage"></i> 90% نجاح</span>
+                            <span><i class="fas fa-coins"></i> 45 نقطة</span>
+                        </div>
+                    </div>
+                    <button class="challenge-btn completed" disabled>
+                        <i class="fas fa-check"></i>
+                        مكتمل
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-heartbeat"></i> إسعافك ينقذ حياتي</h3>
+                    <p>
+                        موقع تعليمي متخصص في تعليم الإسعافات الأولية للطلاب بطريقة مبسطة وممتعة،
+                        بهدف نشر الوعي الصحي وحماية الأطفال من الحوادث اليومية.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li><a href="../about.html">من نحن</a></li>
+                        <li><a href="../objectives.html">الأهداف</a></li>
+                        <li><a href="../contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>المحتوى التعليمي</h3>
+                    <ul>
+                        <li><a href="../articles/">المقالات</a></li>
+                        <li><a href="../videos/">الفيديوهات</a></li>
+                        <li><a href="../infographics/">الإنفوجرافيك</a></li>
+                        <li><a href="index.html">الأنشطة</a></li>
+                        <li><a href="../quiz/">الاختبار</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <p><i class="fas fa-envelope"></i> info@firstaid-edu.com</p>
+                    <p><i class="fas fa-phone"></i> 0123456789</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 إسعافك ينقذ حياتي. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ملفات JavaScript -->
+    <script src="../assets/js/utils.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/activities.js"></script>
+</body>
+
+</html>

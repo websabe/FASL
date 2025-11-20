@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الإنفوجرافيك التعليمي - إسعافك ينقذ حياتي</title>
+    <meta name="description" content="استعرض الإجراءات بشكل بصري سهل من خلال الإنفوجرافيك التفاعلي">
+
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ملفات CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+
+    <!-- أيقونة الموقع -->
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+</head>
+
+<body>
+    <!-- رأس الصفحة -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <span>إسعافك ينقذ حياتي</span>
+            </a>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="../about.html" class="nav-link">من نحن</a></li>
+                <li><a href="../objectives.html" class="nav-link">الأهداف</a></li>
+                <li><a href="../articles/" class="nav-link">المقالات</a></li>
+                <li><a href="../videos/" class="nav-link">الفيديوهات</a></li>
+                <li><a href="index.html" class="nav-link active">الإنفوجرافيك</a></li>
+                <li><a href="../activities/" class="nav-link">الأنشطة</a></li>
+                <li><a href="../quiz/" class="nav-link">الاختبار</a></li>
+                <li><a href="../contact.html" class="nav-link">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- قسم الصفحة الرئيسية -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title animate-fadeInDown">الإنفوجرافيك التعليمي</h1>
+                <p class="page-subtitle animate-fadeInUp animate-delay-200">
+                    استعرض الإجراءات بشكل بصري سهل وممتع
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم تصفية الإنفوجرافيك -->
+    <section class="section">
+        <div class="container">
+            <div class="infographics-filter scroll-reveal">
+                <div class="filter-group">
+                    <label for="category-filter">التصنيف:</label>
+                    <select id="category-filter">
+                        <option value="all">جميع التصنيفات</option>
+                        <option value="basic">أساسيات</option>
+                        <option value="wounds">جروح وكدمات</option>
+                        <option value="burns">حروق</option>
+                        <option value="bleeding">نزيف</option>
+                        <option value="emergency">طوارئ</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="type-filter">النوع:</label>
+                    <select id="type-filter">
+                        <option value="all">جميع الأنواع</option>
+                        <option value="steps">خطوات</option>
+                        <option value="comparison">مقارنة</option>
+                        <option value="timeline">جدول زمني</option>
+                        <option value="statistics">إحصائيات</option>
+                    </select>
+                </div>
+
+                <div class="search-group">
+                    <input type="text" id="search-input" placeholder="ابحث عن إنفوجرافيك...">
+                    <button type="button" class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الإنفوجرافيك التفاعلي -->
+    <section class="section" style="background: var(--gray-100);">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">إنفوجرافيك تفاعلي</h2>
+
+            <!-- أداة الإنفوجرافيك التفاعلي -->
+            <div class="interactive-infographic scroll-reveal animate-delay-200">
+                <div class="infographic-header">
+                    <h3>دليل الإسعافات الأولية - خطوات بسيطة</h3>
+                    <p>اضغط على كل خطوة لمعرفة التفاصيل</p>
+                </div>
+
+                <div class="infographic-steps">
+                    <div class="step-item" data-step="1">
+                        <div class="step-number">1</div>
+                        <div class="step-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="step-content">
+                            <h4>تقييم الموقف</h4>
+                            <p>تحقق من سلامة المكان قبل تقديم المساعدة</p>
+                        </div>
+                        <div class="step-tooltip">
+                            تأكد أن المكان آمن لك وللمصاب قبل الاقتراب
+                        </div>
+                    </div>
+
+                    <div class="step-arrow">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+
+                    <div class="step-item" data-step="2">
+                        <div class="step-number">2</div>
+                        <div class="step-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="step-content">
+                            <h4>اطلب المساعدة</h4>
+                            <p>اتصل بخدمات الطوارئ إذا لزم الأمر</p>
+                        </div>
+                        <div class="step-tooltip">
+                            أرقام الطوارئ: 999 للإسعاف، 911 للشرطة
+                        </div>
+                    </div>
+
+                    <div class="step-arrow">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+
+                    <div class="step-item" data-step="3">
+                        <div class="step-number">3</div>
+                        <div class="step-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <div class="step-content">
+                            <h4>قدم المساعدة</h4>
+                            <p>طبق الإسعافات المناسبة حسب نوع الإصابة</p>
+                        </div>
+                        <div class="step-tooltip">
+                            استخدم صندوق الإسعافات واتبع التعليمات
+                        </div>
+                    </div>
+
+                    <div class="step-arrow">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+
+                    <div class="step-item" data-step="4">
+                        <div class="step-number">4</div>
+                        <div class="step-icon">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="step-content">
+                            <h4>انتظر المساعدة</h4>
+                            <p>ابق مع المصاب حتى وصول المسعفين</p>
+                        </div>
+                        <div class="step-tooltip">
+                            اطمئن المصاب وحدثه باستمرار حتى يصل المسعفون
+                        </div>
+                    </div>
+                </div>
+
+                <div class="infographic-details" id="stepDetails">
+                    <div class="detail-content">
+                        <h3>اختر خطوة لمعرفة التفاصيل</h3>
+                        <p>اضغط على أي خطوة من الخطوات الأربعة أعلاه لمعرفة المزيد من المعلومات والتفاصيل المهمة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم قائمة الإنفوجرافيك -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">جميع الإنفوجرافيك</h2>
+            <div class="infographics-grid" id="infographicsGrid">
+                <!-- إنفوجرافيك 1 -->
+                <div class="infographic-card scroll-reveal animate-delay-100" data-category="basic" data-type="steps">
+                    <div class="infographic-preview">
+                        <div class="infographic-placeholder">
+                            <i class="fas fa-first-aid"></i>
+                            <h4>أساسيات الإسعافات الأولية</h4>
+                            <p>دليل مرئي للمفاهيم الأساسية</p>
+                        </div>
+                        <div class="infographic-overlay">
+                            <button class="view-btn">
+                                <i class="fas fa-eye"></i>
+                                عرض الإنفوجرافيك
+                            </button>
+                        </div>
+                    </div>
+                    <div class="infographic-info">
+                        <h3>أساسيات الإسعافات الأولية</h3>
+                        <p>دليل مرئي شامل للمفاهيم الأساسية والمهمة</p>
+                        <div class="infographic-meta">
+                            <span class="type-tag">خطوات</span>
+                            <span class="level-badge beginner">مبتدئ</span>
+                            <span><i class="fas fa-eye"></i> 1,234</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- إنفوجرافيك 2 -->
+                <div class="infographic-card scroll-reveal animate-delay-200" data-category="wounds" data-type="steps">
+                    <div class="infographic-preview">
+                        <div class="infographic-placeholder">
+                            <i class="fas fa-band-aid"></i>
+                            <h4>تضميد الجروح</h4>
+                            <p>خطوات تضميد الجروح البسيطة</p>
+                        </div>
+                        <div class="infographic-overlay">
+                            <button class="view-btn">
+                                <i class="fas fa-eye"></i>
+                                عرض الإنفوجرافيك
+                            </button>
+                        </div>
+                    </div>
+                    <div class="infographic-info">
+                        <h3>كيفية تضميد الجروح البسيطة</h3>
+                        <p>إجراءات واضحة ومرئية لتضميد الجروح</p>
+                        <div class="infographic-meta">
+                            <span class="type-tag">خطوات</span>
+                            <span class="level-badge beginner">مبتدئ</span>
+                            <span><i class="fas fa-eye"></i> 987</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- إنفوجرافيك 3 -->
+                <div class="infographic-card scroll-reveal animate-delay-300" data-category="burns"
+                    data-type="comparison">
+                    <div class="infographic-preview">
+                        <div class="infographic-placeholder">
+                            <i class="fas fa-fire"></i>
+                            <h4>الحروق - افعل ولا تفعل</h4>
+                            <p>مقارنة بين الصح والخطأ</p>
+                        </div>
+                        <div class="infographic-overlay">
+                            <button class="view-btn">
+                                <i class="fas fa-eye"></i>
+                                عرض الإنفوجرافيك
+                            </button>
+                        </div>
+                    </div>
+                    <div class="infographic-info">
+                        <h3>الحروق - ما يجب فعله وما لا يجب</h3>
+                        <p>مقارنة مرئية بين الإجراءات الصحيحة والخاطئة</p>
+                        <div class="infographic-meta">
+                            <span class="type-tag">مقارنة</span>
+                            <span class="level-badge intermediate">متوسط</span>
+                            <span><i class="fas fa-eye"></i> 756</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- إنفوجرافيك 4 -->
+                <div class="infographic-card scroll-reveal animate-delay-400" data-category="bleeding"
+                    data-type="steps">
+                    <div class="infographic-preview">
+                        <div class="infographic-placeholder">
+                            <i class="fas fa-tint"></i>
+                            <h4>نزيف الأنف</h4>
+                            <p>خطوات سريعة لإيقاف النزيف</p>
+                        </div>
+                        <div class="infographic-overlay">
+                            <button class="view-btn">
+                                <i class="fas fa-eye"></i>
+                                عرض الإنفوجرافيك
+                            </button>
+                        </div>
+                    </div>
+                    <div class="infographic-info">
+                        <h3>إيقاف نزيف الأنف - خطوات سريعة</h3>
+                        <p>دليل مرئي لإيقاف نزيف الأنف بسرعة</p>
+                        <div class="infographic-meta">
+                            <span class="type-tag">خطوات</span>
+                            <span class="level-badge beginner">مبتدئ</span>
+                            <span><i class="fas fa-eye"></i> 543</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- إنفوجرافيك 5 -->
+                <div class="infographic-card scroll-reveal animate-delay-500" data-category="emergency"
+                    data-type="timeline">
+                    <div class="infographic-preview">
+                        <div class="infographic-placeholder">
+                            <i class="fas fa-phone"></i>
+                            <h4>الطوارئ - جدول زمني</h4>
+                            <p>ما يجب فعله في أول 5 دقائق</p>
+                        </div>
+                        <div class="infographic-overlay">
+                            <button class="view-btn">
+                                <i class="fas fa-eye"></i>
+                                عرض الإنفوجرافيك
+                            </button>
+                        </div>
+                    </div>
+                    <div class="infographic-info">
+                        <h3>جدول زمني للطوارئ - أول 5 دقائق</h3>
+                        <p>خطوات مرتبة زمنياً للتعامل مع الطوارئ</p>
+                        <div class="infographic-meta">
+                            <span class="type-tag">جدول زمني</span>
+                            <span class="level-badge intermediate">متوسط</span>
+                            <span><i class="fas fa-eye"></i> 432</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- إنفوجرافيك 6 -->
+                <div class="infographic-card scroll-reveal animate-delay-600" data-category="basic"
+                    data-type="statistics">
+                    <div class="infographic-preview">
+                        <div class="infographic-placeholder">
+                            <i class="fas fa-chart-pie"></i>
+                            <h4>إحصائيات الحوادث</h4>
+                            <p>أنواع الحوادث الشائعة</p>
+                        </div>
+                        <div class="infographic-overlay">
+                            <button class="view-btn">
+                                <i class="fas fa-eye"></i>
+                                عرض الإنفوجرافيك
+                            </button>
+                        </div>
+                    </div>
+                    <div class="infographic-info">
+                        <h3>إحصائيات الحوادث الشائعة</h3>
+                        <p>نسب وأنواع الحوادث التي يتعرض لها الأطفال</p>
+                        <div class="infographic-meta">
+                            <span class="type-tag">إحصائيات</span>
+                            <span class="level-badge beginner">مبتدئ</span>
+                            <span><i class="fas fa-eye"></i> 321</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- إنفوجرافيك 7 -->
+                <div class="infographic-card scroll-reveal animate-delay-700" data-category="wounds"
+                    data-type="comparison">
+                    <div class="infographic-preview">
+                        <div class="infographic-placeholder">
+                            <i class="fas fa-hand-paper"></i>
+                            <h4>أنواع الجروح</h4>
+                            <p>كيفية التعامل مع كل نوع</p>
+                        </div>
+                        <div class="infographic-overlay">
+                            <button class="view-btn">
+                                <i class="fas fa-eye"></i>
+                                عرض الإنفوجرافيك
+                            </button>
+                        </div>
+                    </div>
+                    <div class="infographic-info">
+                        <h3>أنواع الجروح وكيفية التعامل معها</h3>
+                        <p>دليل شامل لأنواع الجروح المختلفة</p>
+                        <div class="infographic-meta">
+                            <span class="type-tag">مقارنة</span>
+                            <span class="level-badge intermediate">متوسط</span>
+                            <span><i class="fas fa-eye"></i> 289</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- إنفوجرافيك 8 -->
+                <div class="infographic-card scroll-reveal animate-delay-800" data-category="emergency"
+                    data-type="steps">
+                    <div class="infographic-preview">
+                        <div class="infographic-placeholder">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <h4>أرقام الطوارئ</h4>
+                            <p>دليل الأرقام المهمة</p>
+                        </div>
+                        <div class="infographic-overlay">
+                            <button class="view-btn">
+                                <i class="fas fa-eye"></i>
+                                عرض الإنفوجرافيك
+                            </button>
+                        </div>
+                    </div>
+                    <div class="infographic-info">
+                        <h3>دليل أرقام الطوارئ المهمة</h3>
+                        <p>جميع الأرقام التي يجب حفظها للطوارئ</p>
+                        <div class="infographic-meta">
+                            <span class="type-tag">خطوات</span>
+                            <span class="level-badge beginner">مبتدئ</span>
+                            <span><i class="fas fa-eye"></i> 198</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- زر تحميل المزيد -->
+            <div class="load-more-container">
+                <button class="load-more-btn" id="loadMoreBtn">
+                    <i class="fas fa-plus"></i>
+                    تحميل المزيد من الإنفوجرافيك
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-heartbeat"></i> إسعافك ينقذ حياتي</h3>
+                    <p>
+                        موقع تعليمي متخصص في تعليم الإسعافات الأولية للطلاب بطريقة مبسطة وممتعة،
+                        بهدف نشر الوعي الصحي وحماية الأطفال من الحوادث اليومية.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li><a href="../about.html">من نحن</a></li>
+                        <li><a href="../objectives.html">الأهداف</a></li>
+                        <li><a href="../contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>المحتوى التعليمي</h3>
+                    <ul>
+                        <li><a href="../articles/">المقالات</a></li>
+                        <li><a href="../videos/">الفيديوهات</a></li>
+                        <li><a href="index.html">الإنفوجرافيك</a></li>
+                        <li><a href="../activities/">الأنشطة</a></li>
+                        <li><a href="../quiz/">الاختبار</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <p><i class="fas fa-envelope"></i> info@firstaid-edu.com</p>
+                    <p><i class="fas fa-phone"></i> 0123456789</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 إسعافك ينقذ حياتي. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ملفات JavaScript -->
+    <script src="../assets/js/utils.js"></script>
+    <script src="../assets/js/main.js"></script>
+
+    <script>
+        // أنماط إضافية لصفحة الإنفوجرافيك
+        const infographicsStyles = document.createElement('style');
+        infographicsStyles.textContent = `
+            .page-hero {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                padding: 8rem 0 4rem;
+                color: white;
+                text-align: center;
+            }
+            
+            .page-title {
+                font-size: 3rem;
+                font-weight: 700;
+                margin-bottom: 1rem;
+            }
+            
+            .page-subtitle {
+                font-size: 1.25rem;
+                opacity: 0.9;
+            }
+            
+            .infographics-filter {
+                background: white;
+                padding: 2rem;
+                border-radius: 12px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                display: flex;
+                gap: 2rem;
+                align-items: center;
+                flex-wrap: wrap;
+                margin-bottom: 3rem;
+            }
+            
+            .filter-group {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+            }
+            
+            .filter-group label {
+                font-weight: 600;
+                color: var(--dark-color);
+            }
+            
+            .filter-group select {
+                padding: 0.5rem 1rem;
+                border: 2px solid var(--gray-200);
+                border-radius: 8px;
+                font-family: var(--font-primary);
+                background: white;
+                cursor: pointer;
+            }
+            
+            .search-group {
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                margin-right: auto;
+            }
+            
+            .search-group input {
+                padding: 0.5rem 1rem;
+                border: 2px solid var(--gray-200);
+                border-radius: 8px;
+                font-family: var(--font-primary);
+                width: 250px;
+            }
+            
+            .search-btn {
+                background: var(--primary-color);
+                color: white;
+                border: none;
+                padding: 0.5rem 1rem;
+                border-radius: 8px;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+            }
+            
+            .search-btn:hover {
+                background: var(--secondary-color);
+            }
+            
+            .interactive-infographic {
+                background: white;
+                border-radius: 12px;
+                padding: 3rem;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                margin-bottom: 3rem;
+            }
+            
+            .infographic-header {
+                text-align: center;
+                margin-bottom: 3rem;
+            }
+            
+            .infographic-header h3 {
+                font-size: 1.5rem;
+                color: var(--dark-color);
+                margin-bottom: 0.5rem;
+            }
+            
+            .infographic-header p {
+                color: var(--gray-600);
+            }
+            
+            .infographic-steps {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+                margin-bottom: 3rem;
+            }
+            
+            .step-item {
+                display: flex;
+                align-items: center;
+                gap: 1.5rem;
+                padding: 1.5rem;
+                background: var(--gray-50);
+                border-radius: 12px;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                position: relative;
+                width: 100%;
+                max-width: 600px;
+            }
+            
+            .step-item:hover {
+                background: var(--primary-color);
+                color: white;
+                transform: translateX(-5px);
+            }
+            
+            .step-item.active {
+                background: var(--secondary-color);
+                color: white;
+                transform: translateX(-10px);
+            }
+            
+            .step-number {
+                width: 50px;
+                height: 50px;
+                background: var(--primary-color);
+                color: white;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: 700;
+                font-size: 1.2rem;
+                flex-shrink: 0;
+            }
+            
+            .step-item:hover .step-number,
+            .step-item.active .step-number {
+                background: rgba(255, 255, 255, 0.2);
+            }
+            
+            .step-icon {
+                font-size: 2rem;
+                color: var(--primary-color);
+            }
+            
+            .step-item:hover .step-icon,
+            .step-item.active .step-icon {
+                color: white;
+            }
+            
+            .step-content {
+                flex: 1;
+            }
+            
+            .step-content h4 {
+                margin: 0 0 0.5rem 0;
+                font-size: 1.1rem;
+            }
+            
+            .step-content p {
+                margin: 0;
+                font-size: 0.9rem;
+                opacity: 0.8;
+            }
+            
+            .step-tooltip {
+                position: absolute;
+                top: 50%;
+                left: 100%;
+                transform: translateY(-50%);
+                background: var(--dark-color);
+                color: white;
+                padding: 0.75rem 1rem;
+                border-radius: 8px;
+                font-size: 0.9rem;
+                white-space: nowrap;
+                opacity: 0;
+                visibility: hidden;
+                transition: all 0.3s ease;
+                margin-left: 1rem;
+                z-index: 10;
+            }
+            
+            .step-tooltip::before {
+                content: '';
+                position: absolute;
+                top: 50%;
+                right: 100%;
+                transform: translateY(-50%);
+                border: 5px solid transparent;
+                border-right-color: var(--dark-color);
+            }
+            
+            .step-item:hover .step-tooltip {
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            .step-arrow {
+                color: var(--gray-400);
+                font-size: 1.5rem;
+                margin: 0.5rem 0;
+            }
+            
+            .infographic-details {
+                background: var(--gray-50);
+                border-radius: 12px;
+                padding: 2rem;
+                min-height: 200px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+            }
+            
+            .detail-content h3 {
+                color: var(--primary-color);
+                margin-bottom: 1rem;
+            }
+            
+            .detail-content p {
+                color: var(--gray-600);
+                line-height: 1.6;
+            }
+            
+            .infographics-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+                gap: 2rem;
+                margin-bottom: 3rem;
+            }
+            
+            .infographic-card {
+                background: white;
+                border-radius: 12px;
+                overflow: hidden;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                cursor: pointer;
+            }
+            
+            .infographic-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            }
+            
+            .infographic-preview {
+                position: relative;
+                height: 250px;
+                background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                text-align: center;
+                padding: 2rem;
+            }
+            
+            .infographic-placeholder i {
+                font-size: 4rem;
+                margin-bottom: 1rem;
+            }
+            
+            .infographic-placeholder h4 {
+                margin: 0 0 0.5rem 0;
+                font-size: 1.25rem;
+            }
+            
+            .infographic-placeholder p {
+                margin: 0;
+                opacity: 0.9;
+                font-size: 0.9rem;
+            }
+            
+            .infographic-overlay {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: rgba(0, 0, 0, 0.8);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                opacity: 0;
+                transition: opacity 0.3s ease;
+            }
+            
+            .infographic-card:hover .infographic-overlay {
+                opacity: 1;
+            }
+            
+            .view-btn {
+                background: white;
+                color: var(--primary-color);
+                border: none;
+                padding: 0.75rem 1.5rem;
+                border-radius: 8px;
+                font-weight: 600;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                transition: all 0.3s ease;
+            }
+            
+            .view-btn:hover {
+                background: var(--primary-color);
+                color: white;
+                transform: translateY(-2px);
+            }
+            
+            .infographic-info {
+                padding: 1.5rem;
+            }
+            
+            .infographic-info h3 {
+                font-size: 1.1rem;
+                color: var(--dark-color);
+                margin-bottom: 0.5rem;
+                line-height: 1.4;
+            }
+            
+            .infographic-info p {
+                color: var(--gray-600);
+                font-size: 0.9rem;
+                margin-bottom: 1rem;
+                line-height: 1.5;
+            }
+            
+            .infographic-meta {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 0.5rem;
+            }
+            
+            .infographic-meta span {
+                display: flex;
+                align-items: center;
+                gap: 0.25rem;
+                color: var(--gray-500);
+                font-size: 0.8rem;
+            }
+            
+            .type-tag {
+                background: var(--primary-color);
+                color: white;
+                padding: 0.25rem 0.5rem;
+                border-radius: 12px;
+                font-size: 0.7rem;
+                font-weight: 500;
+            }
+            
+            .level-badge {
+                padding: 0.25rem 0.5rem;
+                border-radius: 12px;
+                font-size: 0.7rem;
+                font-weight: 500;
+            }
+            
+            .level-badge.beginner {
+                background: #fef3c7;
+                color: #92400e;
+            }
+            
+            .level-badge.intermediate {
+                background: #dbeafe;
+                color: #1e40af;
+            }
+            
+            .level-badge.advanced {
+                background: #d1fae5;
+                color: #065f46;
+            }
+            
+            .load-more-container {
+                text-align: center;
+                margin-top: 3rem;
+            }
+            
+            .load-more-btn {
+                background: transparent;
+                color: var(--primary-color);
+                border: 2px solid var(--primary-color);
+                padding: 0.75rem 2rem;
+                border-radius: 8px;
+                font-size: 1rem;
+                font-weight: 600;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                margin: 0 auto;
+                transition: all 0.3s ease;
+            }
+            
+            .load-more-btn:hover {
+                background: var(--primary-color);
+                color: white;
+            }
+            
+            @media (max-width: 768px) {
+                .page-title {
+                    font-size: 2.5rem;
+                }
+                
+                .infographics-filter {
+                    flex-direction: column;
+                    align-items: stretch;
+                    gap: 1rem;
+                }
+                
+                .filter-group {
+                    flex-direction: column;
+                    align-items: stretch;
+                }
+                
+                .filter-group select {
+                    width: 100%;
+                }
+                
+                .search-group {
+                    width: 100%;
+                    margin-right: 0;
+                }
+                
+                .search-group input {
+                    width: 100%;
+                    flex: 1;
+                }
+                
+                .interactive-infographic {
+                    padding: 2rem 1.5rem;
+                }
+                
+                .step-item {
+                    flex-direction: column;
+                    text-align: center;
+                    gap: 1rem;
+                }
+                
+                .step-tooltip {
+                    position: static;
+                    transform: none;
+                    margin: 1rem 0 0 0;
+                    opacity: 1;
+                    visibility: visible;
+                }
+                
+                .step-tooltip::before {
+                    display: none;
+                }
+                
+                .infographics-grid {
+                    grid-template-columns: 1fr;
+                    gap: 1.5rem;
+                }
+                
+                .infographic-info {
+                    padding: 1rem;
+                }
+            }
+        `;
+        document.head.appendChild(infographicsStyles);
+
+        // وظائف JavaScript للصفحة
+        document.addEventListener('DOMContentLoaded', () => {
+            // الإنفوجرافيك التفاعلي
+            const stepItems = document.querySelectorAll('.step-item');
+            const stepDetails = document.getElementById('stepDetails');
+
+            const stepDetailsContent = {
+                1: {
+                    title: 'تقييم الموقف - الخطوة الأولى',
+                    content: 'قبل أن تقدم المساعدة، تأكد أن المكان آمن. انظر للمخاطر المحتملة مثل السيارات، النار، أو أي شيء قد يعرضك للخطر. لا تتحرك المصاب إلا إذا كان في خطر مباشر.'
+                },
+                2: {
+                    title: 'طلب المساعدة - الخطوة الثانية',
+                    content: 'إذا كانت الإصابة خطيرة، اتصل فوراً بخدمات الطوارئ. أعطهم معلومات واضحة عن الموقع ونوع الإصابة. لا تنسى إعطاء رقمك للبقاء على تواصل.'
+                },
+                3: {
+                    title: 'تقديم المساعدة - الخطوة الثالثة',
+                    content: 'طبق الإسعافات المناسبة حسب نوع الإصابة. استخدم صندوق الإسعافات الأولية واتبع التعليمات الأساسية. لا تتحرك المصاب كثيراً.'
+                },
+                4: {
+                    title: 'انتظار المساعدة - الخطوة الرابعة',
+                    content: 'ابق مع المصاب وطمئنه. تحدث إليه بصوت هادئ واخبره أن المساعدة في الطريق. راقب حالته وكن مستعداً لتقديم مزيد من المساعدة إذا لزم الأمر.'
+                }
+            };
+
+            stepItems.forEach(step => {
+                step.addEventListener('click', () => {
+                    // إزالة النشاط من جميع الخطوات
+                    stepItems.forEach(s => s.classList.remove('active'));
+
+                    // تفعيل الخطوة الحالية
+                    step.classList.add('active');
+
+                    // عرض التفاصيل
+                    const stepNumber = step.dataset.step;
+                    const details = stepDetailsContent[stepNumber];
+
+                    stepDetails.innerHTML = `
+                        <div class="detail-content">
+                            <h3>${details.title}</h3>
+                            <p>${details.content}</p>
+                        </div>
+                    `;
+                });
+            });
+
+            // تصفية الإنفوجرافيك
+            const categoryFilter = document.getElementById('category-filter');
+            const typeFilter = document.getElementById('type-filter');
+            const searchInput = document.getElementById('search-input');
+            const infographicsGrid = document.getElementById('infographicsGrid');
+            const loadMoreBtn = document.getElementById('loadMoreBtn');
+
+            let allInfographics = Array.from(infographicsGrid.querySelectorAll('.infographic-card'));
+            let visibleInfographics = 6; // عدد الإنفوجرافيك الظاهر
+
+            // تهيئة العرض
+            function initializeInfographics() {
+                allInfographics.forEach((infographic, index) => {
+                    if (index < visibleInfographics) {
+                        infographic.style.display = 'block';
+                    } else {
+                        infographic.style.display = 'none';
+                    }
+                });
+                updateLoadMoreButton();
+            }
+
+            // تصفية الإنفوجرافيك
+            function filterInfographics() {
+                const selectedCategory = categoryFilter.value;
+                const selectedType = typeFilter.value;
+                const searchTerm = searchInput.value.toLowerCase();
+
+                let visibleCount = 0;
+
+                allInfographics.forEach(infographic => {
+                    const category = infographic.dataset.category;
+                    const type = infographic.dataset.type;
+                    const title = infographic.querySelector('h3').textContent.toLowerCase();
+                    const description = infographic.querySelector('p').textContent.toLowerCase();
+
+                    const categoryMatch = selectedCategory === 'all' || category === selectedCategory;
+                    const typeMatch = selectedType === 'all' || type === selectedType;
+                    const searchMatch = searchTerm === '' || title.includes(searchTerm) || description.includes(searchTerm);
+
+                    if (categoryMatch && typeMatch && searchMatch) {
+                        if (visibleCount < visibleInfographics) {
+                            infographic.style.display = 'block';
+                            visibleCount++;
+                        } else {
+                            infographic.style.display = 'none';
+                        }
+                    } else {
+                        infographic.style.display = 'none';
+                    }
+                });
+
+                updateLoadMoreButton();
+            }
+
+            // تحديث زر تحميل المزيد
+            function updateLoadMoreButton() {
+                const visibleInfographicsCount = Array.from(allInfographics)
+                    .filter(infographic => infographic.style.display !== 'none').length;
+
+                if (visibleInfographicsCount < allInfographics.length) {
+                    loadMoreBtn.style.display = 'flex';
+                } else {
+                    loadMoreBtn.style.display = 'none';
+                }
+            }
+
+            // تحميل المزيد من الإنفوجرافيك
+            function loadMoreInfographics() {
+                visibleInfographics += 3;
+                filterInfographics();
+            }
+
+            // ربط الأحداث
+            categoryFilter.addEventListener('change', filterInfographics);
+            typeFilter.addEventListener('change', filterInfographics);
+            searchInput.addEventListener('input', filterInfographics);
+            loadMoreBtn.addEventListener('click', loadMoreInfographics);
+
+            // معالجة النقر على الإنفوجرافيك
+            const infographicCards = document.querySelectorAll('.infographic-card');
+            infographicCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    const title = card.querySelector('h3').textContent;
+                    Utils.showNotification(`جاري فتح: ${title}`, 'info');
+                    // هنا يمكن إضافة منطق عرض الإنفوجرافيك الفعلي
+                });
+            });
+
+            // معالجة أزرار العرض
+            const viewButtons = document.querySelectorAll('.view-btn');
+            viewButtons.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const title = btn.closest('.infographic-card').querySelector('h3').textContent;
+                    Utils.showNotification(`جاري فتح: ${title}`, 'info');
+                });
+            });
+
+            // تهيئة الصفحة
+            initializeInfographics();
+        });
+    </script>
+</body>
+
+</html>

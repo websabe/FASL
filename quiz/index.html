@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاختبار التفاعلي - إسعافك ينقذ حياتي</title>
+    <meta name="description" content="اختبر معلوماتك من خلال اختبارات قصيرة لقياس مدى استيعابك للإسعافات الأولية">
+
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ملفات CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+
+    <!-- أيقونة الموقع -->
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+</head>
+
+<body>
+    <!-- رأس الصفحة -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <span>إسعافك ينقذ حياتي</span>
+            </a>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="../about.html" class="nav-link">من نحن</a></li>
+                <li><a href="../objectives.html" class="nav-link">الأهداف</a></li>
+                <li><a href="../articles/" class="nav-link">المقالات</a></li>
+                <li><a href="../videos/" class="nav-link">الفيديوهات</a></li>
+                <li><a href="../infographics/" class="nav-link">الإنفوجرافيك</a></li>
+                <li><a href="../activities/" class="nav-link">الأنشطة</a></li>
+                <li><a href="index.html" class="nav-link active">الاختبار</a></li>
+                <li><a href="../contact.html" class="nav-link">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- قسم الصفحة الرئيسية -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title animate-fadeInDown">الاختبار التفاعلي</h1>
+                <p class="page-subtitle animate-fadeInUp animate-delay-200">
+                    اختبر معلوماتك واكتسب شارات التميز
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم اختيار الاختبار -->
+    <section class="section" id="quizSelection">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">اختر اختبارك</h2>
+            <div class="quiz-selection-grid">
+                <!-- اختبار 1 -->
+                <div class="quiz-card scroll-reveal animate-delay-100" data-quiz="basic">
+                    <div class="quiz-icon">
+                        <i class="fas fa-first-aid"></i>
+                    </div>
+                    <div class="quiz-info">
+                        <h3>الاختبار الأساسي</h3>
+                        <p>10 أسئلة عن أساسيات الإسعافات الأولية</p>
+                        <div class="quiz-meta">
+                            <span><i class="fas fa-clock"></i> 5 دقائق</span>
+                            <span><i class="fas fa-question-circle"></i> 10 أسئلة</span>
+                            <span><i class="fas fa-users"></i> 2,456 متقدم</span>
+                        </div>
+                        <div class="quiz-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">متوسط النجاح:</span>
+                                <span class="stat-value">78%</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">أفضل درجة:</span>
+                                <span class="stat-value">100%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="start-quiz-btn">
+                        <i class="fas fa-play"></i>
+                        ابدأ الاختبار
+                    </button>
+                </div>
+
+                <!-- اختبار 2 -->
+                <div class="quiz-card scroll-reveal animate-delay-200" data-quiz="wounds">
+                    <div class="quiz-icon">
+                        <i class="fas fa-band-aid"></i>
+                    </div>
+                    <div class="quiz-info">
+                        <h3>اختبار الجروح</h3>
+                        <p>اختبر معرفتك بأنواع الجروح وكيفية التعامل معها</p>
+                        <div class="quiz-meta">
+                            <span><i class="fas fa-clock"></i> 7 دقائق</span>
+                            <span><i class="fas fa-question-circle"></i> 12 سؤال</span>
+                            <span><i class="fas fa-users"></i> 1,834 متقدم</span>
+                        </div>
+                        <div class="quiz-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">متوسط النجاح:</span>
+                                <span class="stat-value">72%</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">أفضل درجة:</span>
+                                <span class="stat-value">95%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="start-quiz-btn">
+                        <i class="fas fa-play"></i>
+                        ابدأ الاختبار
+                    </button>
+                </div>
+
+                <!-- اختبار 3 -->
+                <div class="quiz-card scroll-reveal animate-delay-300" data-quiz="emergency">
+                    <div class="quiz-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="quiz-info">
+                        <h3>اختبار الطوارئ</h3>
+                        <p>اختبر معرفتك بالمواقف الطارئة وكيفية الاتصال بالمساعدة</p>
+                        <div class="quiz-meta">
+                            <span><i class="fas fa-clock"></i> 10 دقائق</span>
+                            <span><i class="fas fa-question-circle"></i> 15 سؤال</span>
+                            <span><i class="fas fa-users"></i> 1,567 متقدم</span>
+                        </div>
+                        <div class="quiz-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">متوسط النجاح:</span>
+                                <span class="stat-value">65%</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">أفضل درجة:</span>
+                                <span class="stat-value">93%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="start-quiz-btn">
+                        <i class="fas fa-play"></i>
+                        ابدأ الاختبار
+                    </button>
+                </div>
+
+                <!-- اختبار 4 -->
+                <div class="quiz-card scroll-reveal animate-delay-400" data-quiz="comprehensive">
+                    <div class="quiz-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="quiz-info">
+                        <h3>الاختبار الشامل</h3>
+                        <p>اختبار متقدم يغطي جميع جوانب الإسعافات الأولية</p>
+                        <div class="quiz-meta">
+                            <span><i class="fas fa-clock"></i> 15 دقيقة</span>
+                            <span><i class="fas fa-question-circle"></i> 20 سؤال</span>
+                            <span><i class="fas fa-users"></i> 987 متقدم</span>
+                        </div>
+                        <div class="quiz-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">متوسط النجاح:</span>
+                                <span class="stat-value">58%</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">أفضل درجة:</span>
+                                <span class="stat-value">90%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="start-quiz-btn">
+                        <i class="fas fa-play"></i>
+                        ابدأ الاختبار
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الاختبار التفاعلي -->
+    <section class="section" id="quizSection" style="display: none;">
+        <div class="container">
+            <div class="quiz-container">
+                <!-- رأس الاختبار -->
+                <div class="quiz-header">
+                    <div class="quiz-title">
+                        <h2 id="currentQuizTitle">الاختبار الأساسي</h2>
+                        <p id="currentQuizDescription">اختبر معرفتك بالمفاهيم الأساسية</p>
+                    </div>
+                    <div class="quiz-timer">
+                        <i class="fas fa-clock"></i>
+                        <span id="timer">05:00</span>
+                    </div>
+                </div>
+
+                <!-- شريط التقدم -->
+                <div class="quiz-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-text">
+                        <span id="currentQuestion">1</span> من <span id="totalQuestions">10</span>
+                    </div>
+                </div>
+
+                <!-- منطقة السؤال -->
+                <div class="question-container" id="questionContainer">
+                    <!-- سيتم ملؤها بالمحتوى الديناميكي -->
+                </div>
+
+                <!-- أزرار التحكم -->
+                <div class="quiz-controls">
+                    <button class="control-btn secondary" id="prevBtn" disabled>
+                        <i class="fas fa-arrow-right"></i>
+                        السابق
+                    </button>
+                    <button class="control-btn primary" id="nextBtn">
+                        التالي
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم النتائج -->
+    <section class="section" id="resultsSection" style="display: none;">
+        <div class="container">
+            <div class="results-container">
+                <div class="results-header">
+                    <div class="result-icon" id="resultIcon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h2>تهانينا!</h2>
+                    <p>لقد أكملت الاختبار بنجاح</p>
+                </div>
+
+                <div class="results-content">
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <div class="score-number" id="finalScore">85</div>
+                            <div class="score-label">%</div>
+                        </div>
+                        <div class="score-text">
+                            <h3>درجتك النهائية</h3>
+                            <p id="scoreMessage">أحسنت! أداء ممتاز</p>
+                        </div>
+                    </div>
+
+                    <div class="results-stats">
+                        <div class="stat-card">
+                            <i class="fas fa-check-circle"></i>
+                            <div class="stat-info">
+                                <span class="stat-number" id="correctAnswers">8</span>
+                                <span class="stat-label">إجابات صحيحة</span>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <i class="fas fa-times-circle"></i>
+                            <div class="stat-info">
+                                <span class="stat-number" id="incorrectAnswers">2</span>
+                                <span class="stat-label">إجابات خاطئة</span>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <i class="fas fa-clock"></i>
+                            <div class="stat-info">
+                                <span class="stat-number" id="timeTaken">4:32</span>
+                                <span class="stat-label">الوقت المستغرق</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="performance-analysis">
+                        <h3>تحليل الأداء</h3>
+                        <div class="analysis-grid">
+                            <div class="analysis-item">
+                                <div class="analysis-icon">
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="analysis-content">
+                                    <h4>المواطن القوية</h4>
+                                    <p>الجروح البسيطة، نزيف الأنف</p>
+                                </div>
+                            </div>
+
+                            <div class="analysis-item">
+                                <div class="analysis-icon">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                </div>
+                                <div class="analysis-content">
+                                    <h4>تحتاج لتحسين</h4>
+                                    <p>الحروق، الاتصال بالطوارئ</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="earned-badges">
+                        <h3>الشارات المكتسبة</h3>
+                        <div class="badges-grid">
+                            <div class="badge-item earned">
+                                <div class="badge-icon">
+                                    <i class="fas fa-medal"></i>
+                                </div>
+                                <div class="badge-info">
+                                    <h4>المبتدئ الناجح</h4>
+                                    <p>أكمل أول اختبار بنجاح</p>
+                                </div>
+                            </div>
+
+                            <div class="badge-item earned">
+                                <div class="badge-icon">
+                                    <i class="fas fa-bullseye"></i>
+                                </div>
+                                <div class="badge-info">
+                                    <h4>الدقة العالية</h4>
+                                    <p>أجب بشكل صحيح على 80% من الأسئلة</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="results-actions">
+                    <button class="action-btn secondary" id="reviewBtn">
+                        <i class="fas fa-eye"></i>
+                        مراجعة الإجابات
+                    </button>
+                    <button class="action-btn primary" id="retakeBtn">
+                        <i class="fas fa-redo"></i>
+                        إعادة الاختبار
+                    </button>
+                    <button class="action-btn share" id="shareBtn">
+                        <i class="fas fa-share"></i>
+                        مشاركة النتيجة
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم شارات التميز -->
+    <section class="section" style="background: var(--gray-100);">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">شارات التميز</h2>
+            <div class="badges-showcase">
+                <div class="badge-card scroll-reveal animate-delay-100">
+                    <div class="badge-icon-large">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>المبتدئ الناجح</h3>
+                    <p>أكمل أول اختبار بنجاح</p>
+                    <div class="badge-requirements">
+                        <span>متطلبات: اجتياز أي اختبار</span>
+                    </div>
+                </div>
+
+                <div class="badge-card scroll-reveal animate-delay-200">
+                    <div class="badge-icon-large">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>الدقة العالية</h3>
+                    <p>أجب بشكل صحيح على 80% من الأسئلة</p>
+                    <div class="badge-requirements">
+                        <span>متطلبات: 80% نجاح في أي اختبار</span>
+                    </div>
+                </div>
+
+                <div class="badge-card scroll-reveal animate-delay-300">
+                    <div class="badge-icon-large">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>السرعة الفائقة</h3>
+                    <p>أكمل الاختبار في أقل من نصف الوقت</p>
+                    <div class="badge-requirements">
+                        <span>متطلبات: إكمال الاختبار بأقل من 50% من الوقت</span>
+                    </div>
+                </div>
+
+                <div class="badge-card scroll-reveal animate-delay-400">
+                    <div class="badge-icon-large">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>الخبير الصغير</h3>
+                    <p>احصل على 90% في الاختبار الشامل</p>
+                    <div class="badge-requirements">
+                        <span>متطلبات: 90% نجاح في الاختبار الشامل</span>
+                    </div>
+                </div>
+
+                <div class="badge-card scroll-reveal animate-delay-500">
+                    <div class="badge-icon-large">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>النجم المثالي</h3>
+                    <p>احصل على 100% في أي اختبار</p>
+                    <div class="badge-requirements">
+                        <span>متطلبات: 100% نجاح في أي اختبار</span>
+                    </div>
+                </div>
+
+                <div class="badge-card scroll-reveal animate-delay-600">
+                    <div class="badge-icon-large">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>اللاعب المتواصل</h3>
+                    <p>أكمل 5 اختبارات متتالية</p>
+                    <div class="badge-requirements">
+                        <span>متطلبات: إكمال 5 اختبارات في يوم واحد</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم لوحة الشرف -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">لوحة الشرف</h2>
+            <div class="leaderboard">
+                <div class="leaderboard-header">
+                    <h3>أفضل 10 طلاب هذا الأسبوع</h3>
+                    <p>تنافس مع زملائك وكن من الأفضل!</p>
+                </div>
+
+                <div class="leaderboard-table">
+                    <div class="table-header">
+                        <div class="header-cell">الترتيب</div>
+                        <div class="header-cell">الاسم</div>
+                        <div class="header-cell">النقاط</div>
+                        <div class="header-cell">الشارات</div>
+                        <div class="header-cell">الاختبارات</div>
+                    </div>
+
+                    <div class="table-row gold">
+                        <div class="rank-cell">
+                            <span class="rank-number">1</span>
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <div class="name-cell">
+                            <div class="user-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span>أحمد محمد</span>
+                        </div>
+                        <div class="points-cell">2,450</div>
+                        <div class="badges-cell">
+                            <div class="badge-icons">
+                                <i class="fas fa-medal" title="المبتدئ الناجح"></i>
+                                <i class="fas fa-bullseye" title="الدقة العالية"></i>
+                                <i class="fas fa-star" title="النجم المثالي"></i>
+                            </div>
+                        </div>
+                        <div class="quizzes-cell">8</div>
+                    </div>
+
+                    <div class="table-row silver">
+                        <div class="rank-cell">
+                            <span class="rank-number">2</span>
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="name-cell">
+                            <div class="user-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span>فاطمة الزهراء</span>
+                        </div>
+                        <div class="points-cell">2,180</div>
+                        <div class="badges-cell">
+                            <div class="badge-icons">
+                                <i class="fas fa-medal" title="المبتدئ الناجح"></i>
+                                <i class="fas fa-bullseye" title="الدقة العالية"></i>
+                            </div>
+                        </div>
+                        <div class="quizzes-cell">7</div>
+                    </div>
+
+                    <div class="table-row bronze">
+                        <div class="rank-cell">
+                            <span class="rank-number">3</span>
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="name-cell">
+                            <div class="user-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span>سارة أحمد</span>
+                        </div>
+                        <div class="points-cell">1,950</div>
+                        <div class="badges-cell">
+                            <div class="badge-icons">
+                                <i class="fas fa-medal" title="المبتدئ الناجح"></i>
+                                <i class="fas fa-trophy" title="الخبير الصغير"></i>
+                            </div>
+                        </div>
+                        <div class="quizzes-cell">6</div>
+                    </div>
+
+                    <!-- صفوف إضافية -->
+                    <div class="table-row">
+                        <div class="rank-cell">
+                            <span class="rank-number">4</span>
+                        </div>
+                        <div class="name-cell">
+                            <div class="user-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span>علي حسن</span>
+                        </div>
+                        <div class="points-cell">1,720</div>
+                        <div class="badges-cell">
+                            <div class="badge-icons">
+                                <i class="fas fa-medal" title="المبتدئ الناجح"></i>
+                            </div>
+                        </div>
+                        <div class="quizzes-cell">5</div>
+                    </div>
+
+                    <div class="table-row">
+                        <div class="rank-cell">
+                            <span class="rank-number">5</span>
+                        </div>
+                        <div class="name-cell">
+                            <div class="user-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span>ليلى عبد الرحمن</span>
+                        </div>
+                        <div class="points-cell">1,650</div>
+                        <div class="badges-cell">
+                            <div class="badge-icons">
+                                <i class="fas fa-medal" title="المبتدئ الناجح"></i>
+                                <i class="fas fa-bolt" title="السرعة الفائقة"></i>
+                            </div>
+                        </div>
+                        <div class="quizzes-cell">5</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-heartbeat"></i> إسعافك ينقذ حياتي</h3>
+                    <p>
+                        موقع تعليمي متخصص في تعليم الإسعافات الأولية للطلاب بطريقة مبسطة وممتعة،
+                        بهدف نشر الوعي الصحي وحماية الأطفال من الحوادث اليومية.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li><a href="../about.html">من نحن</a></li>
+                        <li><a href="../objectives.html">الأهداف</a></li>
+                        <li><a href="../contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>المحتوى التعليمي</h3>
+                    <ul>
+                        <li><a href="../articles/">المقالات</a></li>
+                        <li><a href="../videos/">الفيديوهات</a></li>
+                        <li><a href="../infographics/">الإنفوجرافيك</a></li>
+                        <li><a href="../activities/">الأنشطة</a></li>
+                        <li><a href="index.html">الاختبار</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <p><i class="fas fa-envelope"></i> info@firstaid-edu.com</p>
+                    <p><i class="fas fa-phone"></i> 0123456789</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 إسعافك ينقذ حياتي. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ملفات JavaScript -->
+    <script src="../assets/js/utils.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/quiz.js"></script>
+</body>
+
+</html>
